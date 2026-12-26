@@ -33,6 +33,13 @@
   "pagina": "https://www.raiplay.it/dirette/rai3"
  },
  {
+  "nome": "Rai 4K",
+  "url": "https://raievent10-elem-live.akamaized.net/hls/live/619189/raievent10/raievent10/playlist.m3u8",
+  "logo": "https://i.imgur.com/5gkt9DD.png",
+  "guida": null,
+  "pagina": "https://www.raiplay.it/dirette/rai4k"
+ },
+ {
   "nome": "Rete 4",
   "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8",
   "logo": "locale:rete-4",
