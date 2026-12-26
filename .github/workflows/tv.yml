@@ -1,0 +1,42 @@
+name: TV Italia
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  push:
+    branches: [main]
+    paths: ["tv/**", ".github/workflows/tv.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write
+concurrency:
+  group: tv
+  cancel-in-progress: false
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ora
+        run: echo "finestra=$(( $(date +%s) / 14400 ))" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: guida
+          key: guida-${{ steps.ora.outputs.finestra }}
+          restore-keys: guida-
+      - run: python3 tv/genera.py sito/tv --cache guida
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: sito
+      - id: pagina
+        uses: actions/deploy-pages@v4
+      # GitHub spegne le attivita' programmate dopo 60 giorni senza commit: questa chiamata le tiene accese
+      - run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/tv.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

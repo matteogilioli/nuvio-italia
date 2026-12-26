@@ -1,102 +1,147 @@
 #!/usr/bin/env python3
-"""Genera l'addon statico "TV Italia": solo canali gratuiti, solo flussi che rispondono."""
-import json, re, shutil, subprocess, urllib.request
+"""Genera in una cartella l'addon TV Italia da canali.json, con la guida TV di Zappr.
+
+    python3 genera.py CARTELLA [--cache CARTELLA]
+
+Lo lancia GitHub Actions ogni mezz'ora. La guida si riscarica al massimo ogni 4 ore, come la aggiorna Zappr.
+"""
+import argparse, json, shutil, sys, time, urllib.request
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 QUI = Path(__file__).parent
-ELENCO = "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md"
-CANALI = ["Rai 1", "Rai 2", "Rai 3", "Rete 4", "Canale 5", "Italia 1", "La7", "TV8", "Nove",
-          "20 Mediaset", "Rai 4", "Iris", "Rai 5", "Rai Movie", "Rai Premium", "Cielo",
-          "27 Twentyseven", "La 5", "Real Time", "Food Network", "Cine34", "Focus",
-          "Discovery Channel", "Giallo", "Top Crime", "BOING", "Rai Gulp", "Rai YoYo",
-          "Cartoonito", "Super!", "Rai News 24", "Italia 2", "Sky TG24", "TGCOM 24", "DMAX",
-          "Rai Storia", "Mediaset Extra", "HGTV – Home & Garden Tv", "Rai Scuola", "Rai Sport",
-          "Turbo", "Sportitalia Plus", "SuperTennis"]
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-                    "(KHTML, like Gecko) Chrome/140.0 Safari/537.36", "Origin": "https://web.nuvio.tv"}
+BASE = "https://matteogilioli.github.io/nuvio-italia/tv/"
+ROMA = ZoneInfo("Europe/Rome")
+CATALOGHI = [("tv", "tv-italia", "Canali in diretta"), ("samsung", "tv-samsung", "Film, serie e sport gratis"),
+             ("pluto", "tv-pluto", "Pluto TV"), ("locali", "tv-locali", "Canali locali"), ("radio", "tv-radio", "Radio")]
+
+a = argparse.ArgumentParser()
+a.add_argument("cartella", type=Path)
+a.add_argument("--cache", type=Path, default=Path("/tmp/guida-tv"))
+args = a.parse_args()
+adesso = time.time() * 1000
+canali = json.loads((QUI / "canali.json").read_text())
 
 
-def scarica(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12) as r:
-        return r.read(300000).decode("utf-8", "replace"), r.headers.get("Access-Control-Allow-Origin")
+def guida(elenco):
+    f = args.cache / (elenco.replace("/", "_") + ".json")
+    if not f.exists() or time.time() - f.stat().st_mtime > 4 * 3600:
+        try:
+            r = urllib.request.Request(f"https://epg.zappr.stream/{elenco}.json", headers={"User-Agent": "Mozilla/5.0"})
+            dati = urllib.request.urlopen(r, timeout=60).read()
+            json.loads(dati)
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(dati)
+        except Exception as e:
+            print(f"guida {elenco} non aggiornata: {e}", file=sys.stderr)
+    return json.loads(f.read_bytes()) if f.exists() else {}
 
 
-def prova(c):
+elenchi = sorted({c["guida"][0] for c in canali if c.get("guida")})
+with ThreadPoolExecutor(6) as ex:
+    guide = dict(zip(elenchi, ex.map(guida, elenchi)))
+
+
+def guida_xml(nome):
+    """Samsung e Pluto pubblicano poche ore alla volta: si leggono ogni volta dalla fonte usata da Zappr."""
+    canali_xml = {}
     try:
-        testo, cors = scarica(c["url"])
-        return c, testo.startswith("#EXTM3U"), cors or "no CORS"
+        u = f"https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/{nome}/it.xml"
+        radice = ET.fromstring(urllib.request.urlopen(u, timeout=60).read())
     except Exception as e:
-        return c, False, str(e)
+        print(f"guida {nome} non aggiornata: {e}", file=sys.stderr)
+        return {}
+    ms = lambda t: datetime.strptime(t, "%Y%m%d%H%M%S %z").timestamp() * 1000
+    for x in radice.iter("programme"):
+        icona = x.find("icon")
+        canali_xml.setdefault(x.get("channel"), []).append({
+            "name": (x.findtext("title") or "").strip(), "description": x.findtext("desc") or "",
+            "startTime": {"unix": ms(x.get("start"))}, "endTime": {"unix": ms(x.get("stop"))},
+            "image": icona.get("src") if icona is not None else ""})
+    return canali_xml
 
 
-def immagine(c):
-    """Logo intero su sfondo 16:9 leggibile. Serve ImageMagick solo per i canali nuovi."""
-    nome = c["id"].split(":")[1] + ".png"
-    f = QUI / "loghi" / nome
-    if not f.exists():
-        f.parent.mkdir(exist_ok=True)
-        dati = subprocess.run(["curl", "-fsSL", "--max-time", "8", "--retry", "2", "-A", "Mozilla/5.0", c["logo"]],
-                              capture_output=True).stdout
-        if not dati:
-            print("logo non scaricato:", c["nome"])
-            return c["logo"]
-        chiarezza = float(subprocess.run(["magick", "-", "-resize", "1x1!", "-format", "%[fx:intensity]", "info:"], input=dati, capture_output=True, check=True).stdout or 0)
-        fondo = "#1b2440" if chiarezza > 0.75 else "#f1f2f6"
-        subprocess.run(["magick", "-background", "none", "-", "-trim", "+repage", "-resize", "400x200", "-background", fondo, "-gravity", "center",
-                        "-extent", "640x360", "-flatten", "-strip", str(f)], input=dati, check=True)
-    return "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/" + nome
+for fonte, nome in (("samsungtvplus", "SamsungTVPlus"), ("plutotv", "PlutoTV")):
+    fresca = guida_xml(nome)
+    if fresca:
+        guide.setdefault("it/dtt/national", {})[fonte] = fresca
 
 
-def flussi(c):
-    diretta = {"name": "TV Italia", "title": "Diretta", "url": c["url"]}
-    if not c["nome"].startswith("Rai "):
-        return [diretta]
-    # La Rai non lascia leggere il flusso ai siti altrui: nel browser serve la sua pagina
-    diretta["title"] = "Diretta (app TV e telefono)"
-    pagina = "https://www.raiplay.it/dirette/" + c["nome"].lower().replace(" ", "")
-    return [diretta, {"name": "RaiPlay", "title": "Apri su RaiPlay (dal sito web)", "externalUrl": pagina}]
+def programmi(c):
+    if not c.get("guida"):
+        return []
+    elenco, fonte, i = c["guida"]
+    lista = (guide.get(elenco, {}).get(fonte) or {}).get(i) or []
+    buoni = [p for p in lista if p.get("name") and p.get("startTime") and p.get("endTime")]
+    uniti = []
+    for p in sorted(buoni, key=lambda p: p["startTime"]["unix"]):
+        # la fonte spezza lo stesso programma a ogni pubblicita'
+        if uniti and uniti[-1]["name"] == p["name"] and p["startTime"]["unix"] - uniti[-1]["endTime"]["unix"] < 900000:
+            uniti[-1] = {**uniti[-1], "endTime": p["endTime"]}
+        else:
+            uniti.append(p)
+    return [p for p in uniti if p["endTime"]["unix"] > adesso][:12]
+
+
+def ora(p):
+    return datetime.fromtimestamp(p["startTime"]["unix"] / 1000, ROMA).strftime("%H:%M")
 
 
 def scrivi(percorso, dati):
-    f = QUI / percorso
+    f = args.cartella / percorso
     f.parent.mkdir(parents=True, exist_ok=True)
-    f.write_text(json.dumps(dati, ensure_ascii=False, indent=1) + "\n")
+    f.write_text(json.dumps(dati, ensure_ascii=False, separators=(",", ":")))
 
 
-trovati = {}
-for riga in scarica(ELENCO)[0].splitlines():
-    m = re.match(r"\|\s*\d+\s*\|\s*(.+?)\s*\|\s*\[>\]\((.+?)\)\s*\|\s*<img[^>]*src=\"(.+?)\"", riga)
-    if not m:
-        continue
-    nome = re.sub(r"\s*[ⒼⓈ]\s*$", "", m[1]).strip()
-    # d3k8wzt41aflvx e' un rilancio non ufficiale: si usano solo gli indirizzi delle emittenti
-    if nome in CANALI and "d3k8wzt41aflvx" not in m[2]:
-        trovati.setdefault(nome, {"nome": nome, "url": m[2], "logo": m[3],
-                                  "id": "tvitalia:" + re.sub(r"[^a-z0-9]+", "-", nome.lower()).strip("-")})
-with ThreadPoolExecutor(12) as ex:
-    esiti = list(ex.map(prova, [trovati[n] for n in CANALI if n in trovati]))
-buoni = [c for c, ok, _ in esiti if ok]
-for c, ok, nota in esiti:
-    print("OK " if ok else "NO ", c["nome"], nota)
-print("assenti:", [n for n in CANALI if n not in trovati])
-if len(buoni) < 10:
-    raise SystemExit("Troppi canali non rispondono: non cambio niente")
+shutil.copytree(QUI / "loghi", args.cartella / "loghi", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.png"))
+per_gruppo, con_guida = {g: [] for g, _, _ in CATALOGHI}, 0
+for c in canali:
+    prog = programmi(c)
+    logo = f"{BASE}loghi/{c['id']}.webp"
+    breve = {"id": "tvitalia:" + c["id"], "type": "tv", "name": c["nome"], "poster": logo, "background": logo,
+             "posterShape": "landscape", "genres": c.get("regioni") or ["Diretta"], "description": c["nome"] + " in diretta"}
+    intero = dict(breve)
+    if prog:
+        con_guida += 1
+        in_onda = prog[0]["startTime"]["unix"] <= adesso
+        righe = [f"{ora(p)}  {p['name']}" for p in prog]
+        breve["description"] = "  •  ".join(righe[:3])
+        trama = (prog[0].get("description") or "").strip() if in_onda else ""
+        intero["description"] = ("IN ONDA  " if in_onda else "") + "\n".join(righe[:1]) + (f"\n{trama[:400]}" if trama else "") \
+            + ("\n\nPIÙ TARDI\n" + "\n".join(righe[1:]) if righe[1:] else "")
+        if in_onda and str(prog[0].get("image") or "").startswith("https://"):
+            breve["background"] = intero["background"] = prog[0]["image"]
+    per_gruppo[c["gruppo"]].append(breve)
+    scrivi(f"meta/tv/{breve['id']}.json", {"meta": intero})
+    flussi = []
+    if c.get("url"):
+        titolo = "Diretta" if c["web"] else "Diretta (app TV e telefono)"
+        h = c.get("altezza", 0)
+        q = "4K" if h >= 2000 else f"Full HD {h}p" if h >= 1080 else f"HD {h}p" if h >= 720 else f"{h}p" if h else ""
+        flussi.append({"name": "TV Italia" + (f"\n{q}" if q else ""), "title": titolo + (f" · fino a {q}" if q else ""), "url": c["url"]})
+    if c.get("pagina"):
+        sito = "RaiPlay" if "raiplay" in c["pagina"] else "Pluto TV"
+        flussi.append({"name": sito, "title": f"Apri su {sito}", "externalUrl": c["pagina"]})
+    scrivi(f"stream/tv/{breve['id']}.json", {"streams": flussi})
 
-with ThreadPoolExecutor(6) as ex:
-    immagini = list(ex.map(immagine, buoni))
-for d in ("catalog", "meta", "stream"):
-    shutil.rmtree(QUI / d, ignore_errors=True)
-scrivi("manifest.json", {"id": "it.nuvio-italia.tv", "version": "1.0.2", "name": "TV Italia",
-    "description": "Canali italiani gratuiti in diretta", "types": ["tv"], "idPrefixes": ["tvitalia:"],
-    "resources": ["catalog", "meta", "stream"],
-    "catalogs": [{"type": "tv", "id": "tv-italia", "name": "Canali in diretta"}]})
-metas = []
-for c, img in zip(buoni, immagini):
-    base = {"id": c["id"], "type": "tv", "name": c["nome"], "poster": img, "background": img,
-            "posterShape": "landscape", "description": f"{c['nome']} in diretta", "genres": ["TV in diretta"]}
-    metas.append(base)
-    scrivi(f"meta/tv/{c['id']}.json", {"meta": base})
-    scrivi(f"stream/tv/{c['id']}.json", {"streams": flussi(c)})
-scrivi("catalog/tv/tv-italia.json", {"metas": metas})
-print(len(buoni), "canali")
+voci = []
+for gruppo, i, nome in CATALOGHI:
+    voce = {"type": "tv", "id": i, "name": nome}
+    metas = per_gruppo[gruppo]
+    if gruppo == "locali":
+        regioni = sorted({r for m in metas for r in m["genres"]})
+        voce |= {"extra": [{"name": "genre", "options": regioni}], "genres": regioni, "extraSupported": ["genre"]}
+        for r in regioni:
+            scrivi(f"catalog/tv/{i}/genre={r}.json", {"metas": [m for m in metas if r in m["genres"]]})
+    scrivi(f"catalog/tv/{i}.json", {"metas": metas})
+    voci.append(voce)
+scrivi("manifest.json", {"id": "it.nuvio-italia.tv", "version": "2.0.0", "name": "TV Italia",
+                         "description": "Canali italiani gratuiti in diretta, con la guida TV",
+                         "types": ["tv"], "idPrefixes": ["tvitalia:"], "resources": ["catalog", "meta", "stream"],
+                         "catalogs": voci})
+print(len(canali), "canali,", con_guida, "con la guida;", {g: len(m) for g, m in per_gruppo.items()})
+if con_guida < 50:
+    sys.exit("Guida quasi vuota: non pubblico")

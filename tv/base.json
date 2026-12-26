@@ -1,0 +1,445 @@
+[
+ {
+  "nome": "Rai 1",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-1",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-1"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/rai1"
+ },
+ {
+  "nome": "Rai 2",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-2",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-2"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/rai2"
+ },
+ {
+  "nome": "Rai 3",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-3",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-3"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/rai3"
+ },
+ {
+  "nome": "Rete 4",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8",
+  "logo": "locale:rete-4",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "348"
+  ]
+ },
+ {
+  "nome": "Canale 5",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8",
+  "logo": "locale:canale-5",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "79"
+  ]
+ },
+ {
+  "nome": "Italia 1",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8",
+  "logo": "locale:italia-1",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "215"
+  ]
+ },
+ {
+  "nome": "La7",
+  "url": "https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8",
+  "logo": "locale:la7",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "237"
+  ]
+ },
+ {
+  "nome": "TV8",
+  "url": "https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556",
+  "logo": "locale:tv8",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "266"
+  ]
+ },
+ {
+  "nome": "Nove",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8",
+  "logo": "locale:nove",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "118"
+  ]
+ },
+ {
+  "nome": "20 Mediaset",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
+  "logo": "locale:20-mediaset",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1379"
+  ]
+ },
+ {
+  "nome": "Rai 4",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-4",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-4"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/rai4"
+ },
+ {
+  "nome": "Iris",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8",
+  "logo": "locale:iris",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "214"
+  ]
+ },
+ {
+  "nome": "Rai 5",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-5",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-5"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/rai5"
+ },
+ {
+  "nome": "Rai Movie",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-movie",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-movie"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/raimovie"
+ },
+ {
+  "nome": "Rai Premium",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-premium",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-premium"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/raipremium"
+ },
+ {
+  "nome": "Cielo",
+  "url": "https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556",
+  "logo": "locale:cielo",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "96"
+  ]
+ },
+ {
+  "nome": "27 Twentyseven",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/index.m3u8",
+  "logo": "locale:27-twentyseven",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1948"
+  ]
+ },
+ {
+  "nome": "La 5",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8",
+  "logo": "locale:la-5",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "243"
+  ]
+ },
+ {
+  "nome": "Real Time",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
+  "logo": "locale:real-time",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "346"
+  ]
+ },
+ {
+  "nome": "Food Network",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8",
+  "logo": "locale:food-network",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1348"
+  ]
+ },
+ {
+  "nome": "Cine34",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8",
+  "logo": "locale:cine34",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1665"
+  ]
+ },
+ {
+  "nome": "Focus",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/index.m3u8",
+  "logo": "locale:focus",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1346"
+  ]
+ },
+ {
+  "nome": "Discovery Channel",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8",
+  "logo": "locale:discovery-channel",
+  "guida": [
+   "it/dtt/national",
+   "tivu",
+   "294"
+  ]
+ },
+ {
+  "nome": "Giallo",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8",
+  "logo": "locale:giallo",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "191"
+  ]
+ },
+ {
+  "nome": "Top Crime",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8",
+  "logo": "locale:top-crime",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "613"
+  ]
+ },
+ {
+  "nome": "BOING",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/index.m3u8",
+  "logo": "locale:boing",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "51"
+  ]
+ },
+ {
+  "nome": "Rai Gulp",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-gulp",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-gulp"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/raigulp"
+ },
+ {
+  "nome": "Rai YoYo",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-yoyo",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-yoyo"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/raiyoyo"
+ },
+ {
+  "nome": "Cartoonito",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8",
+  "logo": "locale:cartoonito",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "84"
+  ]
+ },
+ {
+  "nome": "Super!",
+  "url": "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8",
+  "logo": "locale:super",
+  "guida": [
+   "it/dtt/national",
+   "sky",
+   "6460"
+  ]
+ },
+ {
+  "nome": "Rai News 24",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-news-24",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-news-24"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/rainews24"
+ },
+ {
+  "nome": "Italia 2",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8",
+  "logo": "locale:italia-2",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "216"
+  ]
+ },
+ {
+  "nome": "Sky TG24",
+  "url": "https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/12221/web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556",
+  "logo": "locale:sky-tg24",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "393"
+  ]
+ },
+ {
+  "nome": "TGCOM 24",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8",
+  "logo": "locale:tgcom-24",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1287"
+  ]
+ },
+ {
+  "nome": "DMAX",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8",
+  "logo": "locale:dmax",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "137"
+  ]
+ },
+ {
+  "nome": "Rai Storia",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-storia",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-storia"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/raistoria"
+ },
+ {
+  "nome": "Mediaset Extra",
+  "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8",
+  "logo": "locale:mediaset-extra",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "257"
+  ]
+ },
+ {
+  "nome": "HGTV – Home & Garden Tv",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
+  "logo": "locale:hgtv-home-garden-tv",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1646"
+  ]
+ },
+ {
+  "nome": "Rai Scuola",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-scuola",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-scuola"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/raiscuola"
+ },
+ {
+  "nome": "Rai Sport",
+  "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5",
+  "logo": "locale:rai-sport",
+  "guida": [
+   "it/dtt/national",
+   "raiplay",
+   "rai-sport"
+  ],
+  "pagina": "https://www.raiplay.it/dirette/raisport"
+ },
+ {
+  "nome": "Turbo",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8",
+  "logo": "locale:turbo",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1384"
+  ]
+ },
+ {
+  "nome": "Sportitalia Plus",
+  "url": "https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8",
+  "logo": "locale:sportitalia-plus",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1387"
+  ]
+ },
+ {
+  "nome": "SuperTennis",
+  "url": "https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8",
+  "logo": "locale:supertennis",
+  "guida": [
+   "it/dtt/national",
+   "blue",
+   "1386"
+  ]
+ }
+]
