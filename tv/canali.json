@@ -718,7 +718,8 @@
    "superguidatv",
    "464"
   ],
-  "web": true
+  "web": true,
+  "altezza": 576
  },
  {
   "id": "il-sole-24-ore-tv",
@@ -740,7 +741,8 @@
    "blue",
    "16"
   ],
-  "web": true
+  "web": true,
+  "altezza": 576
  },
  {
   "id": "bom-channel",
@@ -962,7 +964,8 @@
   "gruppo": "tv",
   "url": "https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8",
   "logo": "https://raw.githubusercontent.com/ZapprTV/channels/main/logos/it/optimized/odeon24.webp",
-  "web": true
+  "web": true,
+  "altezza": 288
  },
  {
   "id": "orler-tv",
@@ -2356,6 +2359,33 @@
   "gruppo": "tv",
   "url": "https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/playlist.m3u8",
   "logo": "https://raw.githubusercontent.com/ZapprTV/channels/main/logos/it/optimized/retetvitalia.webp",
+  "web": true,
+  "altezza": 1080
+ },
+ {
+  "id": "beat-italiano",
+  "nome": "Beat Italiano",
+  "gruppo": "tv",
+  "url": "https://64b16f23efbee.streamlock.net/isgoodforyou2/isgoodforyou2/playlist.m3u8",
+  "logo": "https://raw.githubusercontent.com/ZapprTV/channels/main/logos/it/optimized/beatitaliano.webp",
+  "web": true,
+  "altezza": 720
+ },
+ {
+  "id": "90-is-good",
+  "nome": "90 Is Good",
+  "gruppo": "tv",
+  "url": "https://64b16f23efbee.streamlock.net/isgoodforyou/isgoodforyou/playlist.m3u8",
+  "logo": "https://raw.githubusercontent.com/ZapprTV/channels/main/logos/it/optimized/90isgood.webp",
+  "web": true,
+  "altezza": 720
+ },
+ {
+  "id": "ama-tv",
+  "nome": "Ama TV",
+  "gruppo": "tv",
+  "url": "https://5db313b643fd8.streamlock.net/amatv/amatv/playlist.m3u8",
+  "logo": "https://raw.githubusercontent.com/ZapprTV/channels/main/logos/it/optimized/amatv.webp",
   "web": true,
   "altezza": 1080
  },
@@ -4614,7 +4644,8 @@
    "612e05b885183d0007958101"
   ],
   "pagina": "https://pluto.tv/it/live-tv/612e05b885183d0007958101",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-612e05b885183d0007958101.m3u8"
  },
  {
   "id": "pluto-tv-crackling-fireplace",
@@ -4627,7 +4658,8 @@
    "612ce23f51cce000078eeed5"
   ],
   "pagina": "https://pluto.tv/it/live-tv/612ce23f51cce000078eeed5",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-612ce23f51cce000078eeed5.m3u8"
  },
  {
   "id": "pluto-tv-festive-fireplace",
@@ -4640,7 +4672,8 @@
    "6b041907bc7fd34dead49c4e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6b041907bc7fd34dead49c4e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6b041907bc7fd34dead49c4e.m3u8"
  },
  {
   "id": "that-s-christmas",
@@ -4653,7 +4686,8 @@
    "69ef53e12f4d2b4f9c582e76"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69ef53e12f4d2b4f9c582e76",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8"
  },
  {
   "id": "streghe",
@@ -4666,7 +4700,8 @@
    "67b482d52f8d3da5924857c6"
   ],
   "pagina": "https://pluto.tv/it/live-tv/67b482d52f8d3da5924857c6",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-67b482d52f8d3da5924857c6.m3u8"
  },
  {
   "id": "distretto-di-polizia",
@@ -4679,7 +4714,8 @@
    "691c5ba253a7a030e7c509d8"
   ],
   "pagina": "https://pluto.tv/it/live-tv/691c5ba253a7a030e7c509d8",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-691c5ba253a7a030e7c509d8.m3u8"
  },
  {
   "id": "i-jefferson",
@@ -4692,7 +4728,8 @@
    "62442f28afe626000747f195"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62442f28afe626000747f195",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62442f28afe626000747f195.m3u8"
  },
  {
   "id": "settimo-cielo",
@@ -4705,7 +4742,8 @@
    "6245d3792792150007e20634"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6245d3792792150007e20634",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6245d3792792150007e20634.m3u8"
  },
  {
   "id": "relic-hunter-2",
@@ -4718,7 +4756,8 @@
    "67d9836ba1609bdb523f0c9d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/67d9836ba1609bdb523f0c9d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-67d9836ba1609bdb523f0c9d.m3u8"
  },
  {
   "id": "nina",
@@ -4731,7 +4770,8 @@
    "691c5b2e74baa89ef7230baf"
   ],
   "pagina": "https://pluto.tv/it/live-tv/691c5b2e74baa89ef7230baf",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-691c5b2e74baa89ef7230baf.m3u8"
  },
  {
   "id": "pluto-tv-serie",
@@ -4744,7 +4784,8 @@
    "60b9ff2722bfa400072676ef"
   ],
   "pagina": "https://pluto.tv/it/live-tv/60b9ff2722bfa400072676ef",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8"
  },
  {
   "id": "le-sorelle-mcleod",
@@ -4757,7 +4798,8 @@
    "60a2837f8154ab0007c4dcdf"
   ],
   "pagina": "https://pluto.tv/it/live-tv/60a2837f8154ab0007c4dcdf",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-60a2837f8154ab0007c4dcdf.m3u8"
  },
  {
   "id": "call-the-midwife",
@@ -4770,7 +4812,8 @@
    "6a7c73738a40fc87bcbac99e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6a7c73738a40fc87bcbac99e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6a7c73738a40fc87bcbac99e.m3u8"
  },
  {
   "id": "bbc-series-2",
@@ -4783,7 +4826,8 @@
    "62e7fa5ab5062e0007dcf97d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62e7fa5ab5062e0007dcf97d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62e7fa5ab5062e0007dcf97d.m3u8"
  },
  {
   "id": "the-intern",
@@ -4796,7 +4840,8 @@
    "69664afedcbf5c784492e422"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69664afedcbf5c784492e422",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69664afedcbf5c784492e422.m3u8"
  },
  {
   "id": "flashpoint",
@@ -4809,7 +4854,8 @@
    "66d7120815d2c60008cec006"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66d7120815d2c60008cec006",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66d7120815d2c60008cec006.m3u8"
  },
  {
   "id": "cherif",
@@ -4822,7 +4868,8 @@
    "66a8c7aefe11e500085b1587"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66a8c7aefe11e500085b1587",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66a8c7aefe11e500085b1587.m3u8"
  },
  {
   "id": "tandem",
@@ -4835,7 +4882,8 @@
    "66a8c8b3d2d50d000821fc4c"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66a8c8b3d2d50d000821fc4c",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66a8c8b3d2d50d000821fc4c.m3u8"
  },
  {
   "id": "alice-nevers",
@@ -4848,7 +4896,8 @@
    "66d9aa4315d2c60008d4ac40"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66d9aa4315d2c60008d4ac40",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66d9aa4315d2c60008d4ac40.m3u8"
  },
  {
   "id": "sulle-tracce-del-crimine",
@@ -4861,7 +4910,8 @@
    "66d9a98961dbf00008efb5fc"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66d9a98961dbf00008efb5fc",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66d9a98961dbf00008efb5fc.m3u8"
  },
  {
   "id": "zdf-squadra-speciale-lipsia",
@@ -4874,7 +4924,8 @@
    "69fc9010f6ac24413f520103"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69fc9010f6ac24413f520103",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69fc9010f6ac24413f520103.m3u8"
  },
  {
   "id": "zdf-guardia-costiera",
@@ -4887,7 +4938,8 @@
    "69fc8fd109705ebdf782724a"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69fc8fd109705ebdf782724a",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69fc8fd109705ebdf782724a.m3u8"
  },
  {
   "id": "autostop-per-il-cielo-2",
@@ -4900,7 +4952,8 @@
    "638f286445264d00084ec6dc"
   ],
   "pagina": "https://pluto.tv/it/live-tv/638f286445264d00084ec6dc",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-638f286445264d00084ec6dc.m3u8"
  },
  {
   "id": "pluto-tv-serie-crime",
@@ -4913,7 +4966,8 @@
    "608aa777b907770007e5d05d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa777b907770007e5d05d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8"
  },
  {
   "id": "cin-cin",
@@ -4926,7 +4980,8 @@
    "65cb78b83a116800079e2e35"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65cb78b83a116800079e2e35",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65cb78b83a116800079e2e35.m3u8"
  },
  {
   "id": "love-boat",
@@ -4939,7 +4994,8 @@
    "65cb76723a116800079e1fc3"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65cb76723a116800079e1fc3",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65cb76723a116800079e1fc3.m3u8"
  },
  {
   "id": "dynasty",
@@ -4952,7 +5008,8 @@
    "65cb76ea11ced70008206b66"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65cb76ea11ced70008206b66",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65cb76ea11ced70008206b66.m3u8"
  },
  {
   "id": "mission-impossible",
@@ -4965,7 +5022,8 @@
    "65cb77853ba51e00084cba02"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65cb77853ba51e00084cba02",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65cb77853ba51e00084cba02.m3u8"
  },
  {
   "id": "renegade",
@@ -4978,7 +5036,8 @@
    "634926e4b51d2d00077819a2"
   ],
   "pagina": "https://pluto.tv/it/live-tv/634926e4b51d2d00077819a2",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-634926e4b51d2d00077819a2.m3u8"
  },
  {
   "id": "pluto-tv-film",
@@ -4991,7 +5050,8 @@
    "608aa17fb9f4490007e6419a"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa17fb9f4490007e6419a",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8"
  },
  {
   "id": "pluto-tv-film-azione",
@@ -5004,7 +5064,8 @@
    "608aa20a2e7f270007c4878d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa20a2e7f270007c4878d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8"
  },
  {
   "id": "pluto-tv-horror",
@@ -5017,7 +5078,8 @@
    "61c09e3ac210ed0007606620"
   ],
   "pagina": "https://pluto.tv/it/live-tv/61c09e3ac210ed0007606620",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-61c09e3ac210ed0007606620.m3u8"
  },
  {
   "id": "pluto-tv-film-thriller",
@@ -5030,7 +5092,8 @@
    "608aa5e995132a00075f7005"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa5e995132a00075f7005",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8"
  },
  {
   "id": "pluto-tv-legami-letali",
@@ -5043,7 +5106,8 @@
    "64808a8c536e0c0008a276d1"
   ],
   "pagina": "https://pluto.tv/it/live-tv/64808a8c536e0c0008a276d1",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-64808a8c536e0c0008a276d1.m3u8"
  },
  {
   "id": "pluto-tv-film-romantici",
@@ -5056,7 +5120,8 @@
    "608aa4a4cc92820007b663af"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa4a4cc92820007b663af",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8"
  },
  {
   "id": "pluto-tv-film-commedia",
@@ -5069,7 +5134,8 @@
    "608aa512d67fd900072323db"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa512d67fd900072323db",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8"
  },
  {
   "id": "pluto-tv-western",
@@ -5082,7 +5148,8 @@
    "62e7fb67478a5b0007e6c50c"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62e7fb67478a5b0007e6c50c",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8"
  },
  {
   "id": "cine-peplum",
@@ -5095,7 +5162,8 @@
    "6ab275faa311e7c50eac1243"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6ab275faa311e7c50eac1243",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6ab275faa311e7c50eac1243.m3u8"
  },
  {
   "id": "pluto-tv-toto",
@@ -5108,7 +5176,8 @@
    "65253f9881f942000833ccd5"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65253f9881f942000833ccd5",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8"
  },
  {
   "id": "pluto-tv-alberto-sordi",
@@ -5121,7 +5190,8 @@
    "661f8f01801af800083d9d81"
   ],
   "pagina": "https://pluto.tv/it/live-tv/661f8f01801af800083d9d81",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-661f8f01801af800083d9d81.m3u8"
  },
  {
   "id": "pluto-tv-cinema-italiano",
@@ -5134,7 +5204,8 @@
    "608aa7d8359b270007861489"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa7d8359b270007861489",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8"
  },
  {
   "id": "cinema-poliziottesco",
@@ -5147,7 +5218,8 @@
    "671754d8e482950008962aaf"
   ],
   "pagina": "https://pluto.tv/it/live-tv/671754d8e482950008962aaf",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-671754d8e482950008962aaf.m3u8"
  },
  {
   "id": "pluto-tv-eros",
@@ -5160,7 +5232,8 @@
    "66335489307fa300082bd6e4"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66335489307fa300082bd6e4",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66335489307fa300082bd6e4.m3u8"
  },
  {
   "id": "pluto-tv-notti-di-passione",
@@ -5173,7 +5246,8 @@
    "6911c9704316999535eb21cf"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6911c9704316999535eb21cf",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8"
  },
  {
   "id": "pluto-tv-cinema-orientale",
@@ -5186,7 +5260,8 @@
    "6786235bd648bf0008c2780a"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6786235bd648bf0008c2780a",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8"
  },
  {
   "id": "pluto-tv-film-storici",
@@ -5199,7 +5274,8 @@
    "68750875759366af05a151ce"
   ],
   "pagina": "https://pluto.tv/it/live-tv/68750875759366af05a151ce",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-68750875759366af05a151ce.m3u8"
  },
  {
   "id": "duri-a-morire-2",
@@ -5212,7 +5288,8 @@
    "65f865a62873090008d06382"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65f865a62873090008d06382",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65f865a62873090008d06382.m3u8"
  },
  {
   "id": "gli-immortali-seagal-vs-lundgren",
@@ -5225,7 +5302,8 @@
    "6536608b4f123d000876b78b"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6536608b4f123d000876b78b",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6536608b4f123d000876b78b.m3u8"
  },
  {
   "id": "cinethriller",
@@ -5238,7 +5316,8 @@
    "653660b4295b840008a70ba3"
   ],
   "pagina": "https://pluto.tv/it/live-tv/653660b4295b840008a70ba3",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-653660b4295b840008a70ba3.m3u8"
  },
  {
   "id": "horror-club-2",
@@ -5251,7 +5330,8 @@
    "66c35c0c92b1af0008c8e83a"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66c35c0c92b1af0008c8e83a",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66c35c0c92b1af0008c8e83a.m3u8"
  },
  {
   "id": "pluto-tv-paranormal",
@@ -5264,7 +5344,8 @@
    "66c70033b1a34600087bb09a"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66c70033b1a34600087bb09a",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66c70033b1a34600087bb09a.m3u8"
  },
  {
   "id": "the-asylum",
@@ -5277,7 +5358,8 @@
    "62e8d5369e48940007fc1dc1"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62e8d5369e48940007fc1dc1",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62e8d5369e48940007fc1dc1.m3u8"
  },
  {
   "id": "pluto-tv-serie-sci-fi",
@@ -5290,7 +5372,8 @@
    "67ed14aaf7c5d70b9089c3bf"
   ],
   "pagina": "https://pluto.tv/it/live-tv/67ed14aaf7c5d70b9089c3bf",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-67ed14aaf7c5d70b9089c3bf.m3u8"
  },
  {
   "id": "pluto-tv-sci-fi",
@@ -5303,7 +5386,8 @@
    "61728bb9ee3773000840c1fa"
   ],
   "pagina": "https://pluto.tv/it/live-tv/61728bb9ee3773000840c1fa",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-61728bb9ee3773000840c1fa.m3u8"
  },
  {
   "id": "star-trek-voyager",
@@ -5316,7 +5400,8 @@
    "65cb73d33ba51e00084cabad"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65cb73d33ba51e00084cabad",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65cb73d33ba51e00084cabad.m3u8"
  },
  {
   "id": "andromeda-2",
@@ -5329,7 +5414,8 @@
    "60802d37ee238e0007c94e64"
   ],
   "pagina": "https://pluto.tv/it/live-tv/60802d37ee238e0007c94e64",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-60802d37ee238e0007c94e64.m3u8"
  },
  {
   "id": "sanctuary",
@@ -5342,7 +5428,8 @@
    "63eb57d6c111bc0008fe2658"
   ],
   "pagina": "https://pluto.tv/it/live-tv/63eb57d6c111bc0008fe2658",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-63eb57d6c111bc0008fe2658.m3u8"
  },
  {
   "id": "pluto-tv-true-crime",
@@ -5355,7 +5442,8 @@
    "66d9ab4bf0f17500084e9b7e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66d9ab4bf0f17500084e9b7e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66d9ab4bf0f17500084e9b7e.m3u8"
  },
  {
   "id": "forensic-files-2",
@@ -5368,7 +5456,8 @@
    "64ec5cf50f73a800081310a5"
   ],
   "pagina": "https://pluto.tv/it/live-tv/64ec5cf50f73a800081310a5",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-64ec5cf50f73a800081310a5.m3u8"
  },
  {
   "id": "storie-criminali-2",
@@ -5381,7 +5470,8 @@
    "66177d18c8311c0008d077d0"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66177d18c8311c0008d077d0",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8"
  },
  {
   "id": "il-banco-dei-pugni",
@@ -5394,7 +5484,8 @@
    "60e4507a06171800072339a3"
   ],
   "pagina": "https://pluto.tv/it/live-tv/60e4507a06171800072339a3",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-60e4507a06171800072339a3.m3u8"
  },
  {
   "id": "affare-fatto",
@@ -5407,7 +5498,8 @@
    "64ec5c6644fe100009d114ae"
   ],
   "pagina": "https://pluto.tv/it/live-tv/64ec5c6644fe100009d114ae",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-64ec5c6644fe100009d114ae.m3u8"
  },
  {
   "id": "mayday-disastro-aereo",
@@ -5420,7 +5512,8 @@
    "690cb9140d121b44ad925ac9"
   ],
   "pagina": "https://pluto.tv/it/live-tv/690cb9140d121b44ad925ac9",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-690cb9140d121b44ad925ac9.m3u8"
  },
  {
   "id": "wicked-tuna",
@@ -5433,7 +5526,8 @@
    "67c832cc9b53325ee16fb899"
   ],
   "pagina": "https://pluto.tv/it/live-tv/67c832cc9b53325ee16fb899",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-67c832cc9b53325ee16fb899.m3u8"
  },
  {
   "id": "il-testimone",
@@ -5446,7 +5540,8 @@
    "61fbd3f0733df400076c9a2d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/61fbd3f0733df400076c9a2d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-61fbd3f0733df400076c9a2d.m3u8"
  },
  {
   "id": "catfish",
@@ -5459,7 +5554,8 @@
    "6093f9ed2c75660007322bb7"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6093f9ed2c75660007322bb7",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6093f9ed2c75660007322bb7.m3u8"
  },
  {
   "id": "black-beard-project",
@@ -5472,7 +5568,8 @@
    "6a6880d2ec8f486bf0e69800"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6a6880d2ec8f486bf0e69800",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6a6880d2ec8f486bf0e69800.m3u8"
  },
  {
   "id": "geordie-shore",
@@ -5485,7 +5582,8 @@
    "619263ee9541940007d20d60"
   ],
   "pagina": "https://pluto.tv/it/live-tv/619263ee9541940007d20d60",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8"
  },
  {
   "id": "pluto-tv-shore",
@@ -5498,7 +5596,8 @@
    "67e3b0d2443f0671bc8a1297"
   ],
   "pagina": "https://pluto.tv/it/live-tv/67e3b0d2443f0671bc8a1297",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-67e3b0d2443f0671bc8a1297.m3u8"
  },
  {
   "id": "16-anni-e-incinta",
@@ -5511,7 +5610,8 @@
    "60940a07d88ba90007b9cb71"
   ],
   "pagina": "https://pluto.tv/it/live-tv/60940a07d88ba90007b9cb71",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8"
  },
  {
   "id": "teen-mom",
@@ -5524,7 +5624,8 @@
    "62e7fc8c0d061100083946a9"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62e7fc8c0d061100083946a9",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62e7fc8c0d061100083946a9.m3u8"
  },
  {
   "id": "top-gear-2",
@@ -5537,7 +5638,8 @@
    "64c109a4798def0008a6e03e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/64c109a4798def0008a6e03e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-64c109a4798def0008a6e03e.m3u8"
  },
  {
   "id": "nfl-channel",
@@ -5550,7 +5652,8 @@
    "69690bb672db627531285928"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69690bb672db627531285928",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69690bb672db627531285928.m3u8"
  },
  {
   "id": "inter-24-7-2",
@@ -5563,7 +5666,8 @@
    "691c5bef3a369d8f40192e71"
   ],
   "pagina": "https://pluto.tv/it/live-tv/691c5bef3a369d8f40192e71",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-691c5bef3a369d8f40192e71.m3u8"
  },
  {
   "id": "pluto-tv-snooker-900",
@@ -5576,7 +5680,8 @@
    "69148c76e9dec35c9269a16c"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69148c76e9dec35c9269a16c",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69148c76e9dec35c9269a16c.m3u8"
  },
  {
   "id": "rally-tv",
@@ -5589,7 +5694,8 @@
    "696e0fe49ba4ac18057433ac"
   ],
   "pagina": "https://pluto.tv/it/live-tv/696e0fe49ba4ac18057433ac",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-696e0fe49ba4ac18057433ac.m3u8"
  },
  {
   "id": "automoto-2",
@@ -5602,7 +5708,8 @@
    "6971fc6dca441014e4600f2c"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6971fc6dca441014e4600f2c",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6971fc6dca441014e4600f2c.m3u8"
  },
  {
   "id": "fifa-piu-2",
@@ -5615,7 +5722,8 @@
    "660bfc4424e1d000085b5f93"
   ],
   "pagina": "https://pluto.tv/it/live-tv/660bfc4424e1d000085b5f93",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-660bfc4424e1d000085b5f93.m3u8"
  },
  {
   "id": "world-poker-tour-2",
@@ -5628,7 +5736,8 @@
    "608016e446d73500075ea7e0"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608016e446d73500075ea7e0",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608016e446d73500075ea7e0.m3u8"
  },
  {
   "id": "pluto-tv-sport",
@@ -5641,7 +5750,8 @@
    "608030eff4b6f70007e1684c"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608030eff4b6f70007e1684c",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8"
  },
  {
   "id": "ufc",
@@ -5654,7 +5764,8 @@
    "679203d4bc03978b9b4b79a6"
   ],
   "pagina": "https://pluto.tv/it/live-tv/679203d4bc03978b9b4b79a6",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-679203d4bc03978b9b4b79a6.m3u8"
  },
  {
   "id": "modus-super-series-darts",
@@ -5667,7 +5778,8 @@
    "671655b2daad7f00085d202d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/671655b2daad7f00085d202d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-671655b2daad7f00085d202d.m3u8"
  },
  {
   "id": "south-park",
@@ -5680,7 +5792,8 @@
    "62bc1f502b70e3000706298e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62bc1f502b70e3000706298e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62bc1f502b70e3000706298e.m3u8"
  },
  {
   "id": "i-soliti-idioti",
@@ -5693,7 +5806,8 @@
    "6602acadb2abe500081cf28a"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6602acadb2abe500081cf28a",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6602acadb2abe500081cf28a.m3u8"
  },
  {
   "id": "pluto-tv-scherzi-e-risate",
@@ -5706,7 +5820,8 @@
    "609404b0a8ec810007d8de9d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/609404b0a8ec810007d8de9d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-609404b0a8ec810007d8de9d.m3u8"
  },
  {
   "id": "failarmy-2",
@@ -5719,7 +5834,8 @@
    "608014d19a26320007c92ab6"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608014d19a26320007c92ab6",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608014d19a26320007c92ab6.m3u8"
  },
  {
   "id": "just-for-laughs-gags",
@@ -5732,7 +5848,8 @@
    "6093f48c95132a00075fd859"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6093f48c95132a00075fd859",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6093f48c95132a00075fd859.m3u8"
  },
  {
   "id": "lol-just-for-laughs",
@@ -5745,7 +5862,8 @@
    "65d7211d0d45610008ffcf92"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65d7211d0d45610008ffcf92",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65d7211d0d45610008ffcf92.m3u8"
  },
  {
   "id": "one-piece",
@@ -5758,7 +5876,8 @@
    "69affcad8940750a23a7231a"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69affcad8940750a23a7231a",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69affcad8940750a23a7231a.m3u8"
  },
  {
   "id": "yu-gi-oh-2",
@@ -5771,7 +5890,8 @@
    "63eb82e24e83e70008ab735f"
   ],
   "pagina": "https://pluto.tv/it/live-tv/63eb82e24e83e70008ab735f",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-63eb82e24e83e70008ab735f.m3u8"
  },
  {
   "id": "inazuma-eleven",
@@ -5784,7 +5904,8 @@
    "612375086abc84000738fc03"
   ],
   "pagina": "https://pluto.tv/it/live-tv/612375086abc84000738fc03",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-612375086abc84000738fc03.m3u8"
  },
  {
   "id": "pluto-tv-anime",
@@ -5797,7 +5918,8 @@
    "65b90daed77d450008a43345"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65b90daed77d450008a43345",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65b90daed77d450008a43345.m3u8"
  },
  {
   "id": "mr-bean",
@@ -5810,7 +5932,8 @@
    "6a4399d27d65ad4fa68a8806"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6a4399d27d65ad4fa68a8806",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6a4399d27d65ad4fa68a8806.m3u8"
  },
  {
   "id": "i-puffi",
@@ -5823,7 +5946,8 @@
    "68adb5853efb41cd97ce413d"
   ],
   "pagina": "https://pluto.tv/it/live-tv/68adb5853efb41cd97ce413d",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-68adb5853efb41cd97ce413d.m3u8"
  },
  {
   "id": "avatar",
@@ -5836,7 +5960,8 @@
    "624da1cd2af90c0007c13205"
   ],
   "pagina": "https://pluto.tv/it/live-tv/624da1cd2af90c0007c13205",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-624da1cd2af90c0007c13205.m3u8"
  },
  {
   "id": "due-fantagenitori",
@@ -5849,7 +5974,8 @@
    "62b57a6752a0060008bc65cd"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62b57a6752a0060008bc65cd",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62b57a6752a0060008bc65cd.m3u8"
  },
  {
   "id": "spongebob",
@@ -5862,7 +5988,8 @@
    "6093f9281db477000759fce0"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6093f9281db477000759fce0",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8"
  },
  {
   "id": "pluto-tv-cartoni-animati",
@@ -5875,7 +6002,8 @@
    "6093f6f8351eb0000754afb8"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6093f6f8351eb0000754afb8",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6093f6f8351eb0000754afb8.m3u8"
  },
  {
   "id": "pluto-tv-kids-classics",
@@ -5888,7 +6016,8 @@
    "67f4f99729b03f18cb36647e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/67f4f99729b03f18cb36647e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-67f4f99729b03f18cb36647e.m3u8"
  },
  {
   "id": "barbie-friends",
@@ -5901,7 +6030,8 @@
    "686cfdf894a028da3aac4252"
   ],
   "pagina": "https://pluto.tv/it/live-tv/686cfdf894a028da3aac4252",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-686cfdf894a028da3aac4252.m3u8"
  },
  {
   "id": "mattel-junior",
@@ -5914,7 +6044,8 @@
    "686cfe983ffa5e0c91cdb5df"
   ],
   "pagina": "https://pluto.tv/it/live-tv/686cfe983ffa5e0c91cdb5df",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-686cfe983ffa5e0c91cdb5df.m3u8"
  },
  {
   "id": "teenage-mutant-ninja-turtles",
@@ -5927,7 +6058,8 @@
    "62619405c733e8000732d1fe"
   ],
   "pagina": "https://pluto.tv/it/live-tv/62619405c733e8000732d1fe",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8"
  },
  {
   "id": "gormiti",
@@ -5940,7 +6072,8 @@
    "66a8c64814a2bb00084d09d6"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66a8c64814a2bb00084d09d6",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66a8c64814a2bb00084d09d6.m3u8"
  },
  {
   "id": "pluto-tv-teen",
@@ -5953,7 +6086,8 @@
    "63eb573ba99571000897135b"
   ],
   "pagina": "https://pluto.tv/it/live-tv/63eb573ba99571000897135b",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8"
  },
  {
   "id": "victorious",
@@ -5966,7 +6100,8 @@
    "63c012504faf1c0007abfa93"
   ],
   "pagina": "https://pluto.tv/it/live-tv/63c012504faf1c0007abfa93",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-63c012504faf1c0007abfa93.m3u8"
  },
  {
   "id": "big-time-rush",
@@ -5979,7 +6114,8 @@
    "666174c9f999220008769012"
   ],
   "pagina": "https://pluto.tv/it/live-tv/666174c9f999220008769012",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-666174c9f999220008769012.m3u8"
  },
  {
   "id": "zoey-101",
@@ -5992,7 +6128,8 @@
    "6304ed62410a4c00083c0291"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6304ed62410a4c00083c0291",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6304ed62410a4c00083c0291.m3u8"
  },
  {
   "id": "icarly",
@@ -6005,7 +6142,8 @@
    "609401db8cf51c00084b592e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/609401db8cf51c00084b592e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8"
  },
  {
   "id": "pluto-tv-teen-club",
@@ -6018,7 +6156,8 @@
    "6093f7b5bb49b90007cecaad"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6093f7b5bb49b90007cecaad",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8"
  },
  {
   "id": "h2o-friends-2",
@@ -6031,7 +6170,8 @@
    "69fc903b201df02a8b0f3017"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69fc903b201df02a8b0f3017",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69fc903b201df02a8b0f3017.m3u8"
  },
  {
   "id": "hell-s-kitchen-2",
@@ -6044,7 +6184,8 @@
    "664f0ddbf78a8500092dcffa"
   ],
   "pagina": "https://pluto.tv/it/live-tv/664f0ddbf78a8500092dcffa",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-664f0ddbf78a8500092dcffa.m3u8"
  },
  {
   "id": "gambero-rosso-2",
@@ -6057,7 +6198,8 @@
    "6971fc07c945e6e4e5bc46bf"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6971fc07c945e6e4e5bc46bf",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8"
  },
  {
   "id": "pluto-tv-cucina",
@@ -6070,7 +6212,8 @@
    "608aa718a8ec810007d87fee"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa718a8ec810007d87fee",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa718a8ec810007d87fee.m3u8"
  },
  {
   "id": "pluto-tv-real-life",
@@ -6083,7 +6226,8 @@
    "60801976f92a750007a0699c"
   ],
   "pagina": "https://pluto.tv/it/live-tv/60801976f92a750007a0699c",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8"
  },
  {
   "id": "pluto-tv-viaggi",
@@ -6096,7 +6240,8 @@
    "63c923944207be0007fd0887"
   ],
   "pagina": "https://pluto.tv/it/live-tv/63c923944207be0007fd0887",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8"
  },
  {
   "id": "extreme-makeover-home-edition",
@@ -6109,7 +6254,8 @@
    "6661739641af6400080cd8f1"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6661739641af6400080cd8f1",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6661739641af6400080cd8f1.m3u8"
  },
  {
   "id": "space-live-2",
@@ -6122,7 +6268,8 @@
    "69b1489b5828e7c242d83064"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69b1489b5828e7c242d83064",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69b1489b5828e7c242d83064.m3u8"
  },
  {
   "id": "bbc-earth-2",
@@ -6135,7 +6282,8 @@
    "685a807bd6388ff720b7e3ac"
   ],
   "pagina": "https://pluto.tv/it/live-tv/685a807bd6388ff720b7e3ac",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-685a807bd6388ff720b7e3ac.m3u8"
  },
  {
   "id": "pluto-tv-documentari",
@@ -6148,7 +6296,8 @@
    "608aa8a5709d6b0007b132fe"
   ],
   "pagina": "https://pluto.tv/it/live-tv/608aa8a5709d6b0007b132fe",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-608aa8a5709d6b0007b132fe.m3u8"
  },
  {
   "id": "pluto-tv-storia",
@@ -6161,7 +6310,8 @@
    "65253fdf3fd33c00080214a3"
   ],
   "pagina": "https://pluto.tv/it/live-tv/65253fdf3fd33c00080214a3",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-65253fdf3fd33c00080214a3.m3u8"
  },
  {
   "id": "pluto-tv-arte",
@@ -6174,7 +6324,8 @@
    "6a439aae539f6cfa9cd04d27"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6a439aae539f6cfa9cd04d27",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6a439aae539f6cfa9cd04d27.m3u8"
  },
  {
   "id": "naturescape",
@@ -6187,7 +6338,8 @@
    "610a9ebe8c2ac2000734776e"
   ],
   "pagina": "https://pluto.tv/it/live-tv/610a9ebe8c2ac2000734776e",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-610a9ebe8c2ac2000734776e.m3u8"
  },
  {
   "id": "pluto-tv-natura",
@@ -6200,7 +6352,8 @@
    "60802b37709d6b0007b0c549"
   ],
   "pagina": "https://pluto.tv/it/live-tv/60802b37709d6b0007b0c549",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-60802b37709d6b0007b0c549.m3u8"
  },
  {
   "id": "cbs-news-24-7",
@@ -6213,7 +6366,8 @@
    "6231ec4b62cd1f0007093c7b"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6231ec4b62cd1f0007093c7b",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6231ec4b62cd1f0007093c7b.m3u8"
  },
  {
   "id": "cnn-headlines-international-2",
@@ -6226,7 +6380,8 @@
    "66c45ba803e3b20008d8c294"
   ],
   "pagina": "https://pluto.tv/it/live-tv/66c45ba803e3b20008d8c294",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8"
  },
  {
   "id": "euronews",
@@ -6239,7 +6394,8 @@
    "61b86ea479a4390007c6d5fc"
   ],
   "pagina": "https://pluto.tv/it/live-tv/61b86ea479a4390007c6d5fc",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-61b86ea479a4390007c6d5fc.m3u8"
  },
  {
   "id": "il-sole24ore-tv",
@@ -6252,7 +6408,8 @@
    "6971fc932c004063166ac8fd"
   ],
   "pagina": "https://pluto.tv/it/live-tv/6971fc932c004063166ac8fd",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-6971fc932c004063166ac8fd.m3u8"
  },
  {
   "id": "that-s-60s",
@@ -6265,7 +6422,8 @@
    "69ef572280ef8232ceef596b"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69ef572280ef8232ceef596b",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69ef572280ef8232ceef596b.m3u8"
  },
  {
   "id": "that-s-80s",
@@ -6278,7 +6436,8 @@
    "69ef54f3c700cf0140272def"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69ef54f3c700cf0140272def",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8"
  },
  {
   "id": "that-s-90s-00s",
@@ -6291,7 +6450,8 @@
    "69ef55c3b80e144b55d74e36"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69ef55c3b80e144b55d74e36",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69ef55c3b80e144b55d74e36.m3u8"
  },
  {
   "id": "that-s-rock",
@@ -6304,7 +6464,8 @@
    "69ef5682980899a9edf1a884"
   ],
   "pagina": "https://pluto.tv/it/live-tv/69ef5682980899a9edf1a884",
-  "web": true
+  "web": false,
+  "url": "https://jmp2.uk/plu-69ef5682980899a9edf1a884.m3u8"
  },
  {
   "id": "rete-8",
@@ -7533,7 +7694,8 @@
    "Marche",
    "Trentino"
   ],
-  "web": true
+  "web": true,
+  "altezza": 720
  },
  {
   "id": "etv-marche",
@@ -7555,7 +7717,8 @@
    "Marche",
    "Trentino"
   ],
-  "web": true
+  "web": true,
+  "altezza": 720
  },
  {
   "id": "lazio-tv",
@@ -7581,7 +7744,8 @@
    "Trentino",
    "Veneto"
   ],
-  "web": true
+  "web": true,
+  "altezza": 1080
  },
  {
   "id": "gold-tv",
@@ -7607,7 +7771,8 @@
    "Trentino",
    "Veneto"
   ],
-  "web": true
+  "web": true,
+  "altezza": 1080
  },
  {
   "id": "das-erste",

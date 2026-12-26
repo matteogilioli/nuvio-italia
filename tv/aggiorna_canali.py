@@ -61,7 +61,7 @@ def prova(c):
             return apri(c["url"], 2000)[0].startswith(b"#EXTM3U"), True
         except Exception:
             pass
-    return False, False
+    return (True, False) if c["gruppo"] == "pluto" else (False, False)
 
 
 vecchi = json.loads((QUI / "base.json").read_text())
@@ -83,7 +83,7 @@ def aggiungi(nome, gruppo, url=None, logo=None, guida=None, regione=None, pagina
 
 def zappr(lista, elenco, regione=None, padre=None):
     for x in lista:
-        if x.get("adult") or (padre or {}).get("adult"):
+        if x.get("adult") or (padre or {}).get("adult") is True:
             continue
         url, nome = x.get("url") or "", x.get("name") or ""
         ok = nome and url.startswith("https://") and x.get("type") in ("hls", "audio") and not x.get("license") \
@@ -117,7 +117,7 @@ for x in fast.result()["channels"]:
     if x["type"] == "hls":
         aggiungi(x["name"], "samsung", x["url"], x["logo"], guida)
     elif "pluto.tv" in x["url"]:
-        aggiungi(x["name"], "pluto", None, x["logo"], guida, pagina="https://pluto.tv/it/live-tv/" + x["epg"]["id"])
+        aggiungi(x["name"], "pluto", f"https://jmp2.uk/plu-{x['epg']['id']}.m3u8", x["logo"], guida, pagina="https://pluto.tv/it/live-tv/" + x["epg"]["id"])
 for r, f in regionali.items():
     zappr(f.result()["channels"], f"it/dtt/regional/{r}", REGIONI[r])
 
@@ -132,7 +132,7 @@ for c, (ok, web) in zip(canali, esiti):
     while i in ids:
         i, n = f"{base}-{n}", n + 1
     ids.add(i)
-    buoni.append({"id": i, **{k: v for k, v in c.items() if v and k != "fisso"}, "web": web and "mediapolis.rai.it" not in (c["url"] or "")})
+    buoni.append({"id": i, **{k: v for k, v in c.items() if v and k != "fisso"}, "web": web and not any(h in (c["url"] or "") for h in ("mediapolis.rai.it", "jmp2.uk"))})
 conta = lambda l: {g: sum(c["gruppo"] == g for c in l) for g in ("tv", "samsung", "pluto", "locali", "radio")}
 print("trovati", conta(canali), "\nfunzionano", conta(buoni), "\nnon leggibili dal sito", conta([c for c in buoni if not c["web"]]))
 print("tv scartati:", [c["nome"] for c, (ok, _) in zip(canali, esiti) if not ok and c["gruppo"] == "tv"])
