@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:cielo",
+  "type": "tv",
+  "name": "Cielo",
+  "poster": "https://i.imgur.com/cPluF03.png",
+  "logo": "https://i.imgur.com/cPluF03.png",
+  "posterShape": "square",
+  "description": "Cielo in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

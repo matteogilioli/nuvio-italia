@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:turbo",
+  "type": "tv",
+  "name": "Turbo",
+  "poster": "https://i.imgur.com/TjjVjV0.png",
+  "logo": "https://i.imgur.com/TjjVjV0.png",
+  "posterShape": "square",
+  "description": "Turbo in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

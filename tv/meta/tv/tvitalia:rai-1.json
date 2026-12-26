@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-1",
+  "type": "tv",
+  "name": "Rai 1",
+  "poster": "https://i.imgur.com/CAx7yRm.png",
+  "logo": "https://i.imgur.com/CAx7yRm.png",
+  "posterShape": "square",
+  "description": "Rai 1 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

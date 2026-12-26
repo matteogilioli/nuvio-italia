@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-storia",
+  "type": "tv",
+  "name": "Rai Storia",
+  "poster": "https://i.imgur.com/K8y5q8x.png",
+  "logo": "https://i.imgur.com/K8y5q8x.png",
+  "posterShape": "square",
+  "description": "Rai Storia in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

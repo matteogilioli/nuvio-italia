@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:real-time",
+  "type": "tv",
+  "name": "Real Time",
+  "poster": "https://i.imgur.com/9dcTYg1.png",
+  "logo": "https://i.imgur.com/9dcTYg1.png",
+  "posterShape": "square",
+  "description": "Real Time in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

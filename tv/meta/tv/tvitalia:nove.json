@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:nove",
+  "type": "tv",
+  "name": "Nove",
+  "poster": "https://i.imgur.com/Hp723RU.png",
+  "logo": "https://i.imgur.com/Hp723RU.png",
+  "posterShape": "square",
+  "description": "Nove in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

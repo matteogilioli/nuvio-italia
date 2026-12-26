@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:la7",
+  "type": "tv",
+  "name": "La7",
+  "poster": "https://i.imgur.com/F90mpSa.png",
+  "logo": "https://i.imgur.com/F90mpSa.png",
+  "posterShape": "square",
+  "description": "La7 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

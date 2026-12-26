@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:boing",
+  "type": "tv",
+  "name": "BOING",
+  "poster": "https://i.imgur.com/niSlrqT.png",
+  "logo": "https://i.imgur.com/niSlrqT.png",
+  "posterShape": "square",
+  "description": "BOING in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

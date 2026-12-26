@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:hgtv-home-garden-tv",
+  "type": "tv",
+  "name": "HGTV – Home & Garden Tv",
+  "poster": "https://i.imgur.com/emLNC0U.png",
+  "logo": "https://i.imgur.com/emLNC0U.png",
+  "posterShape": "square",
+  "description": "HGTV – Home & Garden Tv in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-5",
+  "type": "tv",
+  "name": "Rai 5",
+  "poster": "https://i.imgur.com/Leu2zTO.png",
+  "logo": "https://i.imgur.com/Leu2zTO.png",
+  "posterShape": "square",
+  "description": "Rai 5 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rete-4",
+  "type": "tv",
+  "name": "Rete 4",
+  "poster": "https://i.imgur.com/GWx2Fkl.png",
+  "logo": "https://i.imgur.com/GWx2Fkl.png",
+  "posterShape": "square",
+  "description": "Rete 4 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

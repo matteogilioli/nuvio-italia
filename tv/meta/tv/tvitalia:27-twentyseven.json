@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:27-twentyseven",
+  "type": "tv",
+  "name": "27 Twentyseven",
+  "poster": "https://i.imgur.com/y2PdPCK.png",
+  "logo": "https://i.imgur.com/y2PdPCK.png",
+  "posterShape": "square",
+  "description": "27 Twentyseven in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

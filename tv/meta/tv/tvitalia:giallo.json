@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:giallo",
+  "type": "tv",
+  "name": "Giallo",
+  "poster": "https://i.imgur.com/0PIRwZS.png",
+  "logo": "https://i.imgur.com/0PIRwZS.png",
+  "posterShape": "square",
+  "description": "Giallo in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

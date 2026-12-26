@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-premium",
+  "type": "tv",
+  "name": "Rai Premium",
+  "poster": "https://i.imgur.com/RKI4nFy.png",
+  "logo": "https://i.imgur.com/RKI4nFy.png",
+  "posterShape": "square",
+  "description": "Rai Premium in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

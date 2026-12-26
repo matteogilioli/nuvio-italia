@@ -1,0 +1,9 @@
+{
+ "streams": [
+  {
+   "name": "TV Italia",
+   "title": "Diretta",
+   "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5"
+  }
+ ]
+}

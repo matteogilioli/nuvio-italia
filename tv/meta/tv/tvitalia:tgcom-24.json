@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:tgcom-24",
+  "type": "tv",
+  "name": "TGCOM 24",
+  "poster": "https://i.imgur.com/xautVD8.png",
+  "logo": "https://i.imgur.com/xautVD8.png",
+  "posterShape": "square",
+  "description": "TGCOM 24 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

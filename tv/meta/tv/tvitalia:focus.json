@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:focus",
+  "type": "tv",
+  "name": "Focus",
+  "poster": "https://i.imgur.com/M4smqpF.png",
+  "logo": "https://i.imgur.com/M4smqpF.png",
+  "posterShape": "square",
+  "description": "Focus in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

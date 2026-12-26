@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:canale-5",
+  "type": "tv",
+  "name": "Canale 5",
+  "poster": "https://i.imgur.com/p6YdiR1.png",
+  "logo": "https://i.imgur.com/p6YdiR1.png",
+  "posterShape": "square",
+  "description": "Canale 5 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

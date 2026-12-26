@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:mediaset-extra",
+  "type": "tv",
+  "name": "Mediaset Extra",
+  "poster": "https://i.imgur.com/mM8lopo.png",
+  "logo": "https://i.imgur.com/mM8lopo.png",
+  "posterShape": "square",
+  "description": "Mediaset Extra in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

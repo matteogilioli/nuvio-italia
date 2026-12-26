@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:italia-2",
+  "type": "tv",
+  "name": "Italia 2",
+  "poster": "https://i.imgur.com/nq48sjO.png",
+  "logo": "https://i.imgur.com/nq48sjO.png",
+  "posterShape": "square",
+  "description": "Italia 2 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:supertennis",
+  "type": "tv",
+  "name": "SuperTennis",
+  "poster": "https://i.imgur.com/GzsPlbX.png",
+  "logo": "https://i.imgur.com/GzsPlbX.png",
+  "posterShape": "square",
+  "description": "SuperTennis in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

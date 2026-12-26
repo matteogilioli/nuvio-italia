@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-sport",
+  "type": "tv",
+  "name": "Rai Sport",
+  "poster": "https://i.imgur.com/xsGljsb.png",
+  "logo": "https://i.imgur.com/xsGljsb.png",
+  "posterShape": "square",
+  "description": "Rai Sport in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

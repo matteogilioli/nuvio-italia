@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-movie",
+  "type": "tv",
+  "name": "Rai Movie",
+  "poster": "https://i.imgur.com/RKpO8CE.png",
+  "logo": "https://i.imgur.com/RKpO8CE.png",
+  "posterShape": "square",
+  "description": "Rai Movie in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:la-5",
+  "type": "tv",
+  "name": "La 5",
+  "poster": "https://i.imgur.com/UNyJaho.png",
+  "logo": "https://i.imgur.com/UNyJaho.png",
+  "posterShape": "square",
+  "description": "La 5 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

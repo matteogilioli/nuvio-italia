@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-2",
+  "type": "tv",
+  "name": "Rai 2",
+  "poster": "https://i.imgur.com/zA0PTcs.png",
+  "logo": "https://i.imgur.com/zA0PTcs.png",
+  "posterShape": "square",
+  "description": "Rai 2 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

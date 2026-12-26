@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:food-network",
+  "type": "tv",
+  "name": "Food Network",
+  "poster": "https://i.imgur.com/i60OYr9.png",
+  "logo": "https://i.imgur.com/i60OYr9.png",
+  "posterShape": "square",
+  "description": "Food Network in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

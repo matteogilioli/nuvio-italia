@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-scuola",
+  "type": "tv",
+  "name": "Rai Scuola",
+  "poster": "https://i.imgur.com/tmtJW6s.png",
+  "logo": "https://i.imgur.com/tmtJW6s.png",
+  "posterShape": "square",
+  "description": "Rai Scuola in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

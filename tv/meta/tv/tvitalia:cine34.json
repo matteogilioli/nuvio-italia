@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:cine34",
+  "type": "tv",
+  "name": "Cine34",
+  "poster": "https://i.imgur.com/YyldwhI.png",
+  "logo": "https://i.imgur.com/YyldwhI.png",
+  "posterShape": "square",
+  "description": "Cine34 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

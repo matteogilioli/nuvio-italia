@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:discovery-channel",
+  "type": "tv",
+  "name": "Discovery Channel",
+  "poster": "https://i.imgur.com/5IxIFJ0.png",
+  "logo": "https://i.imgur.com/5IxIFJ0.png",
+  "posterShape": "square",
+  "description": "Discovery Channel in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

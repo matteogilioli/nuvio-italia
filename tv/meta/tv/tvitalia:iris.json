@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:iris",
+  "type": "tv",
+  "name": "Iris",
+  "poster": "https://i.imgur.com/Ixz1BY3.png",
+  "logo": "https://i.imgur.com/Ixz1BY3.png",
+  "posterShape": "square",
+  "description": "Iris in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:sky-tg24",
+  "type": "tv",
+  "name": "Sky TG24",
+  "poster": "https://i.imgur.com/q4d3Dah.png",
+  "logo": "https://i.imgur.com/q4d3Dah.png",
+  "posterShape": "square",
+  "description": "Sky TG24 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

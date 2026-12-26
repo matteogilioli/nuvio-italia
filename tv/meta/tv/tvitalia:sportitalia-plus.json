@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:sportitalia-plus",
+  "type": "tv",
+  "name": "Sportitalia Plus",
+  "poster": "https://i.imgur.com/hu56Ya5.png",
+  "logo": "https://i.imgur.com/hu56Ya5.png",
+  "posterShape": "square",
+  "description": "Sportitalia Plus in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

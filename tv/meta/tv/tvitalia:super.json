@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:super",
+  "type": "tv",
+  "name": "Super!",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Super%21_logo_2015.svg/330px-Super%21_logo_2015.svg.png",
+  "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Super%21_logo_2015.svg/330px-Super%21_logo_2015.svg.png",
+  "posterShape": "square",
+  "description": "Super! in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

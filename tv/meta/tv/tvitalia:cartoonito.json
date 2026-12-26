@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:cartoonito",
+  "type": "tv",
+  "name": "Cartoonito",
+  "poster": "https://i.imgur.com/oK2DcDJ.png",
+  "logo": "https://i.imgur.com/oK2DcDJ.png",
+  "posterShape": "square",
+  "description": "Cartoonito in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

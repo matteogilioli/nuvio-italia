@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-gulp",
+  "type": "tv",
+  "name": "Rai Gulp",
+  "poster": "https://i.imgur.com/lu1DPVb.png",
+  "logo": "https://i.imgur.com/lu1DPVb.png",
+  "posterShape": "square",
+  "description": "Rai Gulp in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

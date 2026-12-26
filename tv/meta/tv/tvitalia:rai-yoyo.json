@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-yoyo",
+  "type": "tv",
+  "name": "Rai YoYo",
+  "poster": "https://i.imgur.com/DRSa3ys.png",
+  "logo": "https://i.imgur.com/DRSa3ys.png",
+  "posterShape": "square",
+  "description": "Rai YoYo in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

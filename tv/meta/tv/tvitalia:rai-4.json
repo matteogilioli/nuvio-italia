@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-4",
+  "type": "tv",
+  "name": "Rai 4",
+  "poster": "https://i.imgur.com/XFkZRfv.png",
+  "logo": "https://i.imgur.com/XFkZRfv.png",
+  "posterShape": "square",
+  "description": "Rai 4 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

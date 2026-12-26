@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:dmax",
+  "type": "tv",
+  "name": "DMAX",
+  "poster": "https://i.imgur.com/dmEmRX7.png",
+  "logo": "https://i.imgur.com/dmEmRX7.png",
+  "posterShape": "square",
+  "description": "DMAX in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

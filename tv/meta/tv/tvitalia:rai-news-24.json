@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:rai-news-24",
+  "type": "tv",
+  "name": "Rai News 24",
+  "poster": "https://i.imgur.com/gdzGwB6.png",
+  "logo": "https://i.imgur.com/gdzGwB6.png",
+  "posterShape": "square",
+  "description": "Rai News 24 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

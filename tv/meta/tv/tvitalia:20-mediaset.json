@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:20-mediaset",
+  "type": "tv",
+  "name": "20 Mediaset",
+  "poster": "https://i.imgur.com/It13jwX.png",
+  "logo": "https://i.imgur.com/It13jwX.png",
+  "posterShape": "square",
+  "description": "20 Mediaset in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "tvitalia:italia-1",
+  "type": "tv",
+  "name": "Italia 1",
+  "poster": "https://i.imgur.com/oCiOxBG.png",
+  "logo": "https://i.imgur.com/oCiOxBG.png",
+  "posterShape": "square",
+  "description": "Italia 1 in diretta",
+  "genres": [
+   "TV in diretta"
+  ]
+ }
+}
