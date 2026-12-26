@@ -1,9 +1,0 @@
-{
- "streams": [
-  {
-   "name": "TV Italia",
-   "title": "Diretta",
-   "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8"
-  }
- ]
-}
