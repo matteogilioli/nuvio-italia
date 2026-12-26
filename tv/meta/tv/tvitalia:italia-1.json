@@ -3,9 +3,9 @@
   "id": "tvitalia:italia-1",
   "type": "tv",
   "name": "Italia 1",
-  "poster": "https://i.imgur.com/oCiOxBG.png",
-  "logo": "https://i.imgur.com/oCiOxBG.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/italia-1.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/italia-1.png",
+  "posterShape": "landscape",
   "description": "Italia 1 in diretta",
   "genres": [
    "TV in diretta"

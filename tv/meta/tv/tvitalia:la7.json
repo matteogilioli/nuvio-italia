@@ -3,9 +3,9 @@
   "id": "tvitalia:la7",
   "type": "tv",
   "name": "La7",
-  "poster": "https://i.imgur.com/F90mpSa.png",
-  "logo": "https://i.imgur.com/F90mpSa.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/la7.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/la7.png",
+  "posterShape": "landscape",
   "description": "La7 in diretta",
   "genres": [
    "TV in diretta"

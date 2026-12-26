@@ -3,9 +3,9 @@
   "id": "tvitalia:discovery-channel",
   "type": "tv",
   "name": "Discovery Channel",
-  "poster": "https://i.imgur.com/5IxIFJ0.png",
-  "logo": "https://i.imgur.com/5IxIFJ0.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/discovery-channel.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/discovery-channel.png",
+  "posterShape": "landscape",
   "description": "Discovery Channel in diretta",
   "genres": [
    "TV in diretta"

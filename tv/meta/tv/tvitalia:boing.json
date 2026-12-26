@@ -3,9 +3,9 @@
   "id": "tvitalia:boing",
   "type": "tv",
   "name": "BOING",
-  "poster": "https://i.imgur.com/niSlrqT.png",
-  "logo": "https://i.imgur.com/niSlrqT.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/boing.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/boing.png",
+  "posterShape": "landscape",
   "description": "BOING in diretta",
   "genres": [
    "TV in diretta"

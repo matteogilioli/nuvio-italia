@@ -3,9 +3,9 @@
   "id": "tvitalia:iris",
   "type": "tv",
   "name": "Iris",
-  "poster": "https://i.imgur.com/Ixz1BY3.png",
-  "logo": "https://i.imgur.com/Ixz1BY3.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/iris.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/iris.png",
+  "posterShape": "landscape",
   "description": "Iris in diretta",
   "genres": [
    "TV in diretta"

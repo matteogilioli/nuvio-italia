@@ -3,9 +3,9 @@
   "id": "tvitalia:27-twentyseven",
   "type": "tv",
   "name": "27 Twentyseven",
-  "poster": "https://i.imgur.com/y2PdPCK.png",
-  "logo": "https://i.imgur.com/y2PdPCK.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/27-twentyseven.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/27-twentyseven.png",
+  "posterShape": "landscape",
   "description": "27 Twentyseven in diretta",
   "genres": [
    "TV in diretta"

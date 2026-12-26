@@ -3,9 +3,9 @@
   "id": "tvitalia:rai-storia",
   "type": "tv",
   "name": "Rai Storia",
-  "poster": "https://i.imgur.com/K8y5q8x.png",
-  "logo": "https://i.imgur.com/K8y5q8x.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-storia.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-storia.png",
+  "posterShape": "landscape",
   "description": "Rai Storia in diretta",
   "genres": [
    "TV in diretta"

@@ -3,9 +3,9 @@
   "id": "tvitalia:rai-scuola",
   "type": "tv",
   "name": "Rai Scuola",
-  "poster": "https://i.imgur.com/tmtJW6s.png",
-  "logo": "https://i.imgur.com/tmtJW6s.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-scuola.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-scuola.png",
+  "posterShape": "landscape",
   "description": "Rai Scuola in diretta",
   "genres": [
    "TV in diretta"

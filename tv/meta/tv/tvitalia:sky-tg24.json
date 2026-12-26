@@ -3,9 +3,9 @@
   "id": "tvitalia:sky-tg24",
   "type": "tv",
   "name": "Sky TG24",
-  "poster": "https://i.imgur.com/q4d3Dah.png",
-  "logo": "https://i.imgur.com/q4d3Dah.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/sky-tg24.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/sky-tg24.png",
+  "posterShape": "landscape",
   "description": "Sky TG24 in diretta",
   "genres": [
    "TV in diretta"

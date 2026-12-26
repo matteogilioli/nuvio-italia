@@ -3,9 +3,9 @@
   "id": "tvitalia:rete-4",
   "type": "tv",
   "name": "Rete 4",
-  "poster": "https://i.imgur.com/GWx2Fkl.png",
-  "logo": "https://i.imgur.com/GWx2Fkl.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rete-4.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rete-4.png",
+  "posterShape": "landscape",
   "description": "Rete 4 in diretta",
   "genres": [
    "TV in diretta"

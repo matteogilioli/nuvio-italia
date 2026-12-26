@@ -4,9 +4,9 @@
    "id": "tvitalia:rai-1",
    "type": "tv",
    "name": "Rai 1",
-   "poster": "https://i.imgur.com/CAx7yRm.png",
-   "logo": "https://i.imgur.com/CAx7yRm.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-1.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-1.png",
+   "posterShape": "landscape",
    "description": "Rai 1 in diretta",
    "genres": [
     "TV in diretta"
@@ -16,9 +16,9 @@
    "id": "tvitalia:rai-2",
    "type": "tv",
    "name": "Rai 2",
-   "poster": "https://i.imgur.com/zA0PTcs.png",
-   "logo": "https://i.imgur.com/zA0PTcs.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-2.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-2.png",
+   "posterShape": "landscape",
    "description": "Rai 2 in diretta",
    "genres": [
     "TV in diretta"
@@ -28,9 +28,9 @@
    "id": "tvitalia:rai-3",
    "type": "tv",
    "name": "Rai 3",
-   "poster": "https://i.imgur.com/9kuQCIi.png",
-   "logo": "https://i.imgur.com/9kuQCIi.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-3.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-3.png",
+   "posterShape": "landscape",
    "description": "Rai 3 in diretta",
    "genres": [
     "TV in diretta"
@@ -40,9 +40,9 @@
    "id": "tvitalia:rete-4",
    "type": "tv",
    "name": "Rete 4",
-   "poster": "https://i.imgur.com/GWx2Fkl.png",
-   "logo": "https://i.imgur.com/GWx2Fkl.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rete-4.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rete-4.png",
+   "posterShape": "landscape",
    "description": "Rete 4 in diretta",
    "genres": [
     "TV in diretta"
@@ -52,9 +52,9 @@
    "id": "tvitalia:canale-5",
    "type": "tv",
    "name": "Canale 5",
-   "poster": "https://i.imgur.com/p6YdiR1.png",
-   "logo": "https://i.imgur.com/p6YdiR1.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/canale-5.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/canale-5.png",
+   "posterShape": "landscape",
    "description": "Canale 5 in diretta",
    "genres": [
     "TV in diretta"
@@ -64,9 +64,9 @@
    "id": "tvitalia:italia-1",
    "type": "tv",
    "name": "Italia 1",
-   "poster": "https://i.imgur.com/oCiOxBG.png",
-   "logo": "https://i.imgur.com/oCiOxBG.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/italia-1.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/italia-1.png",
+   "posterShape": "landscape",
    "description": "Italia 1 in diretta",
    "genres": [
     "TV in diretta"
@@ -76,9 +76,9 @@
    "id": "tvitalia:la7",
    "type": "tv",
    "name": "La7",
-   "poster": "https://i.imgur.com/F90mpSa.png",
-   "logo": "https://i.imgur.com/F90mpSa.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/la7.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/la7.png",
+   "posterShape": "landscape",
    "description": "La7 in diretta",
    "genres": [
     "TV in diretta"
@@ -88,9 +88,9 @@
    "id": "tvitalia:tv8",
    "type": "tv",
    "name": "TV8",
-   "poster": "https://i.imgur.com/xvoHVOU.png",
-   "logo": "https://i.imgur.com/xvoHVOU.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/tv8.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/tv8.png",
+   "posterShape": "landscape",
    "description": "TV8 in diretta",
    "genres": [
     "TV in diretta"
@@ -100,9 +100,9 @@
    "id": "tvitalia:nove",
    "type": "tv",
    "name": "Nove",
-   "poster": "https://i.imgur.com/Hp723RU.png",
-   "logo": "https://i.imgur.com/Hp723RU.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/nove.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/nove.png",
+   "posterShape": "landscape",
    "description": "Nove in diretta",
    "genres": [
     "TV in diretta"
@@ -112,9 +112,9 @@
    "id": "tvitalia:20-mediaset",
    "type": "tv",
    "name": "20 Mediaset",
-   "poster": "https://i.imgur.com/It13jwX.png",
-   "logo": "https://i.imgur.com/It13jwX.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/20-mediaset.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/20-mediaset.png",
+   "posterShape": "landscape",
    "description": "20 Mediaset in diretta",
    "genres": [
     "TV in diretta"
@@ -124,9 +124,9 @@
    "id": "tvitalia:rai-4",
    "type": "tv",
    "name": "Rai 4",
-   "poster": "https://i.imgur.com/XFkZRfv.png",
-   "logo": "https://i.imgur.com/XFkZRfv.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-4.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-4.png",
+   "posterShape": "landscape",
    "description": "Rai 4 in diretta",
    "genres": [
     "TV in diretta"
@@ -136,9 +136,9 @@
    "id": "tvitalia:iris",
    "type": "tv",
    "name": "Iris",
-   "poster": "https://i.imgur.com/Ixz1BY3.png",
-   "logo": "https://i.imgur.com/Ixz1BY3.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/iris.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/iris.png",
+   "posterShape": "landscape",
    "description": "Iris in diretta",
    "genres": [
     "TV in diretta"
@@ -148,9 +148,9 @@
    "id": "tvitalia:rai-5",
    "type": "tv",
    "name": "Rai 5",
-   "poster": "https://i.imgur.com/Leu2zTO.png",
-   "logo": "https://i.imgur.com/Leu2zTO.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-5.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-5.png",
+   "posterShape": "landscape",
    "description": "Rai 5 in diretta",
    "genres": [
     "TV in diretta"
@@ -160,9 +160,9 @@
    "id": "tvitalia:rai-movie",
    "type": "tv",
    "name": "Rai Movie",
-   "poster": "https://i.imgur.com/RKpO8CE.png",
-   "logo": "https://i.imgur.com/RKpO8CE.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-movie.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-movie.png",
+   "posterShape": "landscape",
    "description": "Rai Movie in diretta",
    "genres": [
     "TV in diretta"
@@ -172,9 +172,9 @@
    "id": "tvitalia:rai-premium",
    "type": "tv",
    "name": "Rai Premium",
-   "poster": "https://i.imgur.com/RKI4nFy.png",
-   "logo": "https://i.imgur.com/RKI4nFy.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-premium.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-premium.png",
+   "posterShape": "landscape",
    "description": "Rai Premium in diretta",
    "genres": [
     "TV in diretta"
@@ -184,9 +184,9 @@
    "id": "tvitalia:cielo",
    "type": "tv",
    "name": "Cielo",
-   "poster": "https://i.imgur.com/cPluF03.png",
-   "logo": "https://i.imgur.com/cPluF03.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cielo.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cielo.png",
+   "posterShape": "landscape",
    "description": "Cielo in diretta",
    "genres": [
     "TV in diretta"
@@ -196,9 +196,9 @@
    "id": "tvitalia:27-twentyseven",
    "type": "tv",
    "name": "27 Twentyseven",
-   "poster": "https://i.imgur.com/y2PdPCK.png",
-   "logo": "https://i.imgur.com/y2PdPCK.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/27-twentyseven.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/27-twentyseven.png",
+   "posterShape": "landscape",
    "description": "27 Twentyseven in diretta",
    "genres": [
     "TV in diretta"
@@ -208,9 +208,9 @@
    "id": "tvitalia:la-5",
    "type": "tv",
    "name": "La 5",
-   "poster": "https://i.imgur.com/UNyJaho.png",
-   "logo": "https://i.imgur.com/UNyJaho.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/la-5.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/la-5.png",
+   "posterShape": "landscape",
    "description": "La 5 in diretta",
    "genres": [
     "TV in diretta"
@@ -220,9 +220,9 @@
    "id": "tvitalia:real-time",
    "type": "tv",
    "name": "Real Time",
-   "poster": "https://i.imgur.com/9dcTYg1.png",
-   "logo": "https://i.imgur.com/9dcTYg1.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/real-time.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/real-time.png",
+   "posterShape": "landscape",
    "description": "Real Time in diretta",
    "genres": [
     "TV in diretta"
@@ -232,9 +232,9 @@
    "id": "tvitalia:food-network",
    "type": "tv",
    "name": "Food Network",
-   "poster": "https://i.imgur.com/i60OYr9.png",
-   "logo": "https://i.imgur.com/i60OYr9.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/food-network.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/food-network.png",
+   "posterShape": "landscape",
    "description": "Food Network in diretta",
    "genres": [
     "TV in diretta"
@@ -244,9 +244,9 @@
    "id": "tvitalia:cine34",
    "type": "tv",
    "name": "Cine34",
-   "poster": "https://i.imgur.com/YyldwhI.png",
-   "logo": "https://i.imgur.com/YyldwhI.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cine34.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cine34.png",
+   "posterShape": "landscape",
    "description": "Cine34 in diretta",
    "genres": [
     "TV in diretta"
@@ -256,9 +256,9 @@
    "id": "tvitalia:focus",
    "type": "tv",
    "name": "Focus",
-   "poster": "https://i.imgur.com/M4smqpF.png",
-   "logo": "https://i.imgur.com/M4smqpF.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/focus.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/focus.png",
+   "posterShape": "landscape",
    "description": "Focus in diretta",
    "genres": [
     "TV in diretta"
@@ -268,9 +268,9 @@
    "id": "tvitalia:discovery-channel",
    "type": "tv",
    "name": "Discovery Channel",
-   "poster": "https://i.imgur.com/5IxIFJ0.png",
-   "logo": "https://i.imgur.com/5IxIFJ0.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/discovery-channel.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/discovery-channel.png",
+   "posterShape": "landscape",
    "description": "Discovery Channel in diretta",
    "genres": [
     "TV in diretta"
@@ -280,9 +280,9 @@
    "id": "tvitalia:giallo",
    "type": "tv",
    "name": "Giallo",
-   "poster": "https://i.imgur.com/0PIRwZS.png",
-   "logo": "https://i.imgur.com/0PIRwZS.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/giallo.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/giallo.png",
+   "posterShape": "landscape",
    "description": "Giallo in diretta",
    "genres": [
     "TV in diretta"
@@ -292,9 +292,9 @@
    "id": "tvitalia:top-crime",
    "type": "tv",
    "name": "Top Crime",
-   "poster": "https://i.imgur.com/RFIwv9O.png",
-   "logo": "https://i.imgur.com/RFIwv9O.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/top-crime.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/top-crime.png",
+   "posterShape": "landscape",
    "description": "Top Crime in diretta",
    "genres": [
     "TV in diretta"
@@ -304,9 +304,9 @@
    "id": "tvitalia:boing",
    "type": "tv",
    "name": "BOING",
-   "poster": "https://i.imgur.com/niSlrqT.png",
-   "logo": "https://i.imgur.com/niSlrqT.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/boing.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/boing.png",
+   "posterShape": "landscape",
    "description": "BOING in diretta",
    "genres": [
     "TV in diretta"
@@ -316,9 +316,9 @@
    "id": "tvitalia:rai-gulp",
    "type": "tv",
    "name": "Rai Gulp",
-   "poster": "https://i.imgur.com/lu1DPVb.png",
-   "logo": "https://i.imgur.com/lu1DPVb.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-gulp.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-gulp.png",
+   "posterShape": "landscape",
    "description": "Rai Gulp in diretta",
    "genres": [
     "TV in diretta"
@@ -328,9 +328,9 @@
    "id": "tvitalia:rai-yoyo",
    "type": "tv",
    "name": "Rai YoYo",
-   "poster": "https://i.imgur.com/DRSa3ys.png",
-   "logo": "https://i.imgur.com/DRSa3ys.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-yoyo.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-yoyo.png",
+   "posterShape": "landscape",
    "description": "Rai YoYo in diretta",
    "genres": [
     "TV in diretta"
@@ -340,9 +340,9 @@
    "id": "tvitalia:cartoonito",
    "type": "tv",
    "name": "Cartoonito",
-   "poster": "https://i.imgur.com/oK2DcDJ.png",
-   "logo": "https://i.imgur.com/oK2DcDJ.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cartoonito.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cartoonito.png",
+   "posterShape": "landscape",
    "description": "Cartoonito in diretta",
    "genres": [
     "TV in diretta"
@@ -352,9 +352,9 @@
    "id": "tvitalia:super",
    "type": "tv",
    "name": "Super!",
-   "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Super%21_logo_2015.svg/330px-Super%21_logo_2015.svg.png",
-   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Super%21_logo_2015.svg/330px-Super%21_logo_2015.svg.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/super.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/super.png",
+   "posterShape": "landscape",
    "description": "Super! in diretta",
    "genres": [
     "TV in diretta"
@@ -364,9 +364,9 @@
    "id": "tvitalia:rai-news-24",
    "type": "tv",
    "name": "Rai News 24",
-   "poster": "https://i.imgur.com/gdzGwB6.png",
-   "logo": "https://i.imgur.com/gdzGwB6.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-news-24.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-news-24.png",
+   "posterShape": "landscape",
    "description": "Rai News 24 in diretta",
    "genres": [
     "TV in diretta"
@@ -376,9 +376,9 @@
    "id": "tvitalia:italia-2",
    "type": "tv",
    "name": "Italia 2",
-   "poster": "https://i.imgur.com/nq48sjO.png",
-   "logo": "https://i.imgur.com/nq48sjO.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/italia-2.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/italia-2.png",
+   "posterShape": "landscape",
    "description": "Italia 2 in diretta",
    "genres": [
     "TV in diretta"
@@ -388,9 +388,9 @@
    "id": "tvitalia:sky-tg24",
    "type": "tv",
    "name": "Sky TG24",
-   "poster": "https://i.imgur.com/q4d3Dah.png",
-   "logo": "https://i.imgur.com/q4d3Dah.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/sky-tg24.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/sky-tg24.png",
+   "posterShape": "landscape",
    "description": "Sky TG24 in diretta",
    "genres": [
     "TV in diretta"
@@ -400,9 +400,9 @@
    "id": "tvitalia:tgcom-24",
    "type": "tv",
    "name": "TGCOM 24",
-   "poster": "https://i.imgur.com/xautVD8.png",
-   "logo": "https://i.imgur.com/xautVD8.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/tgcom-24.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/tgcom-24.png",
+   "posterShape": "landscape",
    "description": "TGCOM 24 in diretta",
    "genres": [
     "TV in diretta"
@@ -412,9 +412,9 @@
    "id": "tvitalia:dmax",
    "type": "tv",
    "name": "DMAX",
-   "poster": "https://i.imgur.com/dmEmRX7.png",
-   "logo": "https://i.imgur.com/dmEmRX7.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/dmax.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/dmax.png",
+   "posterShape": "landscape",
    "description": "DMAX in diretta",
    "genres": [
     "TV in diretta"
@@ -424,9 +424,9 @@
    "id": "tvitalia:rai-storia",
    "type": "tv",
    "name": "Rai Storia",
-   "poster": "https://i.imgur.com/K8y5q8x.png",
-   "logo": "https://i.imgur.com/K8y5q8x.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-storia.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-storia.png",
+   "posterShape": "landscape",
    "description": "Rai Storia in diretta",
    "genres": [
     "TV in diretta"
@@ -436,9 +436,9 @@
    "id": "tvitalia:mediaset-extra",
    "type": "tv",
    "name": "Mediaset Extra",
-   "poster": "https://i.imgur.com/mM8lopo.png",
-   "logo": "https://i.imgur.com/mM8lopo.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/mediaset-extra.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/mediaset-extra.png",
+   "posterShape": "landscape",
    "description": "Mediaset Extra in diretta",
    "genres": [
     "TV in diretta"
@@ -448,9 +448,9 @@
    "id": "tvitalia:hgtv-home-garden-tv",
    "type": "tv",
    "name": "HGTV – Home & Garden Tv",
-   "poster": "https://i.imgur.com/emLNC0U.png",
-   "logo": "https://i.imgur.com/emLNC0U.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/hgtv-home-garden-tv.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/hgtv-home-garden-tv.png",
+   "posterShape": "landscape",
    "description": "HGTV – Home & Garden Tv in diretta",
    "genres": [
     "TV in diretta"
@@ -460,9 +460,9 @@
    "id": "tvitalia:rai-scuola",
    "type": "tv",
    "name": "Rai Scuola",
-   "poster": "https://i.imgur.com/tmtJW6s.png",
-   "logo": "https://i.imgur.com/tmtJW6s.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-scuola.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-scuola.png",
+   "posterShape": "landscape",
    "description": "Rai Scuola in diretta",
    "genres": [
     "TV in diretta"
@@ -472,9 +472,9 @@
    "id": "tvitalia:rai-sport",
    "type": "tv",
    "name": "Rai Sport",
-   "poster": "https://i.imgur.com/xsGljsb.png",
-   "logo": "https://i.imgur.com/xsGljsb.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-sport.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-sport.png",
+   "posterShape": "landscape",
    "description": "Rai Sport in diretta",
    "genres": [
     "TV in diretta"
@@ -484,9 +484,9 @@
    "id": "tvitalia:turbo",
    "type": "tv",
    "name": "Turbo",
-   "poster": "https://i.imgur.com/TjjVjV0.png",
-   "logo": "https://i.imgur.com/TjjVjV0.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/turbo.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/turbo.png",
+   "posterShape": "landscape",
    "description": "Turbo in diretta",
    "genres": [
     "TV in diretta"
@@ -496,9 +496,9 @@
    "id": "tvitalia:sportitalia-plus",
    "type": "tv",
    "name": "Sportitalia Plus",
-   "poster": "https://i.imgur.com/hu56Ya5.png",
-   "logo": "https://i.imgur.com/hu56Ya5.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/sportitalia-plus.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/sportitalia-plus.png",
+   "posterShape": "landscape",
    "description": "Sportitalia Plus in diretta",
    "genres": [
     "TV in diretta"
@@ -508,9 +508,9 @@
    "id": "tvitalia:supertennis",
    "type": "tv",
    "name": "SuperTennis",
-   "poster": "https://i.imgur.com/GzsPlbX.png",
-   "logo": "https://i.imgur.com/GzsPlbX.png",
-   "posterShape": "square",
+   "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/supertennis.png",
+   "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/supertennis.png",
+   "posterShape": "landscape",
    "description": "SuperTennis in diretta",
    "genres": [
     "TV in diretta"

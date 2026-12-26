@@ -3,9 +3,9 @@
   "id": "tvitalia:rai-yoyo",
   "type": "tv",
   "name": "Rai YoYo",
-  "poster": "https://i.imgur.com/DRSa3ys.png",
-  "logo": "https://i.imgur.com/DRSa3ys.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-yoyo.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-yoyo.png",
+  "posterShape": "landscape",
   "description": "Rai YoYo in diretta",
   "genres": [
    "TV in diretta"

@@ -3,9 +3,9 @@
   "id": "tvitalia:rai-5",
   "type": "tv",
   "name": "Rai 5",
-  "poster": "https://i.imgur.com/Leu2zTO.png",
-  "logo": "https://i.imgur.com/Leu2zTO.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-5.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-5.png",
+  "posterShape": "landscape",
   "description": "Rai 5 in diretta",
   "genres": [
    "TV in diretta"

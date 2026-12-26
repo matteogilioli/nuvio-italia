@@ -3,9 +3,9 @@
   "id": "tvitalia:turbo",
   "type": "tv",
   "name": "Turbo",
-  "poster": "https://i.imgur.com/TjjVjV0.png",
-  "logo": "https://i.imgur.com/TjjVjV0.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/turbo.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/turbo.png",
+  "posterShape": "landscape",
   "description": "Turbo in diretta",
   "genres": [
    "TV in diretta"

@@ -3,9 +3,9 @@
   "id": "tvitalia:mediaset-extra",
   "type": "tv",
   "name": "Mediaset Extra",
-  "poster": "https://i.imgur.com/mM8lopo.png",
-  "logo": "https://i.imgur.com/mM8lopo.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/mediaset-extra.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/mediaset-extra.png",
+  "posterShape": "landscape",
   "description": "Mediaset Extra in diretta",
   "genres": [
    "TV in diretta"

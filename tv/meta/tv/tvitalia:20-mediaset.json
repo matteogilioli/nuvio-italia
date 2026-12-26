@@ -3,9 +3,9 @@
   "id": "tvitalia:20-mediaset",
   "type": "tv",
   "name": "20 Mediaset",
-  "poster": "https://i.imgur.com/It13jwX.png",
-  "logo": "https://i.imgur.com/It13jwX.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/20-mediaset.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/20-mediaset.png",
+  "posterShape": "landscape",
   "description": "20 Mediaset in diretta",
   "genres": [
    "TV in diretta"

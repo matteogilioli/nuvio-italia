@@ -3,9 +3,9 @@
   "id": "tvitalia:rai-1",
   "type": "tv",
   "name": "Rai 1",
-  "poster": "https://i.imgur.com/CAx7yRm.png",
-  "logo": "https://i.imgur.com/CAx7yRm.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-1.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-1.png",
+  "posterShape": "landscape",
   "description": "Rai 1 in diretta",
   "genres": [
    "TV in diretta"

@@ -3,9 +3,9 @@
   "id": "tvitalia:dmax",
   "type": "tv",
   "name": "DMAX",
-  "poster": "https://i.imgur.com/dmEmRX7.png",
-  "logo": "https://i.imgur.com/dmEmRX7.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/dmax.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/dmax.png",
+  "posterShape": "landscape",
   "description": "DMAX in diretta",
   "genres": [
    "TV in diretta"

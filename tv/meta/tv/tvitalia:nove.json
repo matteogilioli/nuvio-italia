@@ -3,9 +3,9 @@
   "id": "tvitalia:nove",
   "type": "tv",
   "name": "Nove",
-  "poster": "https://i.imgur.com/Hp723RU.png",
-  "logo": "https://i.imgur.com/Hp723RU.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/nove.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/nove.png",
+  "posterShape": "landscape",
   "description": "Nove in diretta",
   "genres": [
    "TV in diretta"

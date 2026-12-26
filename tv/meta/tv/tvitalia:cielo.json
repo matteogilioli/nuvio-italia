@@ -3,9 +3,9 @@
   "id": "tvitalia:cielo",
   "type": "tv",
   "name": "Cielo",
-  "poster": "https://i.imgur.com/cPluF03.png",
-  "logo": "https://i.imgur.com/cPluF03.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cielo.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/cielo.png",
+  "posterShape": "landscape",
   "description": "Cielo in diretta",
   "genres": [
    "TV in diretta"

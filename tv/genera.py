@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Genera l'addon statico "TV Italia": solo canali gratuiti, solo flussi che rispondono."""
-import json, re, shutil, urllib.request
+import json, re, shutil, subprocess, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -30,6 +30,24 @@ def prova(c):
         return c, False, str(e)
 
 
+def immagine(c):
+    """Logo intero su sfondo 16:9 leggibile. Serve ImageMagick solo per i canali nuovi."""
+    nome = c["id"].split(":")[1] + ".png"
+    f = QUI / "loghi" / nome
+    if not f.exists():
+        f.parent.mkdir(exist_ok=True)
+        dati = subprocess.run(["curl", "-fsSL", "--max-time", "8", "--retry", "2", "-A", "Mozilla/5.0", c["logo"]],
+                              capture_output=True).stdout
+        if not dati:
+            print("logo non scaricato:", c["nome"])
+            return c["logo"]
+        chiarezza = float(subprocess.run(["magick", "-", "-resize", "1x1!", "-format", "%[fx:intensity]", "info:"], input=dati, capture_output=True, check=True).stdout or 0)
+        fondo = "#1b2440" if chiarezza > 0.75 else "#f1f2f6"
+        subprocess.run(["magick", "-background", "none", "-", "-trim", "+repage", "-resize", "400x200", "-background", fondo, "-gravity", "center",
+                        "-extent", "640x360", "-flatten", "-strip", str(f)], input=dati, check=True)
+    return "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/" + nome
+
+
 def scrivi(percorso, dati):
     f = QUI / percorso
     f.parent.mkdir(parents=True, exist_ok=True)
@@ -55,16 +73,18 @@ print("assenti:", [n for n in CANALI if n not in trovati])
 if len(buoni) < 10:
     raise SystemExit("Troppi canali non rispondono: non cambio niente")
 
+with ThreadPoolExecutor(6) as ex:
+    immagini = list(ex.map(immagine, buoni))
 for d in ("catalog", "meta", "stream"):
     shutil.rmtree(QUI / d, ignore_errors=True)
-scrivi("manifest.json", {"id": "it.nuvio-italia.tv", "version": "1.0.0", "name": "TV Italia",
+scrivi("manifest.json", {"id": "it.nuvio-italia.tv", "version": "1.0.1", "name": "TV Italia",
     "description": "Canali italiani gratuiti in diretta", "types": ["tv"], "idPrefixes": ["tvitalia:"],
     "resources": ["catalog", "meta", "stream"],
     "catalogs": [{"type": "tv", "id": "tv-italia", "name": "Canali in diretta"}]})
 metas = []
-for c in buoni:
-    base = {"id": c["id"], "type": "tv", "name": c["nome"], "poster": c["logo"], "logo": c["logo"],
-            "posterShape": "square", "description": f"{c['nome']} in diretta", "genres": ["TV in diretta"]}
+for c, img in zip(buoni, immagini):
+    base = {"id": c["id"], "type": "tv", "name": c["nome"], "poster": img, "background": img,
+            "posterShape": "landscape", "description": f"{c['nome']} in diretta", "genres": ["TV in diretta"]}
     metas.append(base)
     scrivi(f"meta/tv/{c['id']}.json", {"meta": base})
     scrivi(f"stream/tv/{c['id']}.json", {"streams": [{"name": "TV Italia", "title": "Diretta", "url": c["url"]}]})

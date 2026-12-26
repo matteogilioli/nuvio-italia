@@ -3,9 +3,9 @@
   "id": "tvitalia:top-crime",
   "type": "tv",
   "name": "Top Crime",
-  "poster": "https://i.imgur.com/RFIwv9O.png",
-  "logo": "https://i.imgur.com/RFIwv9O.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/top-crime.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/top-crime.png",
+  "posterShape": "landscape",
   "description": "Top Crime in diretta",
   "genres": [
    "TV in diretta"

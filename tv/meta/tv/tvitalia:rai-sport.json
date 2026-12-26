@@ -3,9 +3,9 @@
   "id": "tvitalia:rai-sport",
   "type": "tv",
   "name": "Rai Sport",
-  "poster": "https://i.imgur.com/xsGljsb.png",
-  "logo": "https://i.imgur.com/xsGljsb.png",
-  "posterShape": "square",
+  "poster": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-sport.png",
+  "background": "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/rai-sport.png",
+  "posterShape": "landscape",
   "description": "Rai Sport in diretta",
   "genres": [
    "TV in diretta"
