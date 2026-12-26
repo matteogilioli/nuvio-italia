@@ -48,6 +48,16 @@ def immagine(c):
     return "https://raw.githubusercontent.com/matteogilioli/nuvio-italia/main/tv/loghi/" + nome
 
 
+def flussi(c):
+    diretta = {"name": "TV Italia", "title": "Diretta", "url": c["url"]}
+    if not c["nome"].startswith("Rai "):
+        return [diretta]
+    # La Rai non lascia leggere il flusso ai siti altrui: nel browser serve la sua pagina
+    diretta["title"] = "Diretta (app TV e telefono)"
+    pagina = "https://www.raiplay.it/dirette/" + c["nome"].lower().replace(" ", "")
+    return [diretta, {"name": "RaiPlay", "title": "Apri su RaiPlay (dal sito web)", "externalUrl": pagina}]
+
+
 def scrivi(percorso, dati):
     f = QUI / percorso
     f.parent.mkdir(parents=True, exist_ok=True)
@@ -77,7 +87,7 @@ with ThreadPoolExecutor(6) as ex:
     immagini = list(ex.map(immagine, buoni))
 for d in ("catalog", "meta", "stream"):
     shutil.rmtree(QUI / d, ignore_errors=True)
-scrivi("manifest.json", {"id": "it.nuvio-italia.tv", "version": "1.0.1", "name": "TV Italia",
+scrivi("manifest.json", {"id": "it.nuvio-italia.tv", "version": "1.0.2", "name": "TV Italia",
     "description": "Canali italiani gratuiti in diretta", "types": ["tv"], "idPrefixes": ["tvitalia:"],
     "resources": ["catalog", "meta", "stream"],
     "catalogs": [{"type": "tv", "id": "tv-italia", "name": "Canali in diretta"}]})
@@ -87,6 +97,6 @@ for c, img in zip(buoni, immagini):
             "posterShape": "landscape", "description": f"{c['nome']} in diretta", "genres": ["TV in diretta"]}
     metas.append(base)
     scrivi(f"meta/tv/{c['id']}.json", {"meta": base})
-    scrivi(f"stream/tv/{c['id']}.json", {"streams": [{"name": "TV Italia", "title": "Diretta", "url": c["url"]}]})
+    scrivi(f"stream/tv/{c['id']}.json", {"streams": flussi(c)})
 scrivi("catalog/tv/tv-italia.json", {"metas": metas})
 print(len(buoni), "canali")

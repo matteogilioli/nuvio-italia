@@ -2,8 +2,13 @@
  "streams": [
   {
    "name": "TV Italia",
-   "title": "Diretta",
+   "title": "Diretta (app TV e telefono)",
    "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=rainet/4.0.5"
+  },
+  {
+   "name": "RaiPlay",
+   "title": "Apri su RaiPlay (dal sito web)",
+   "externalUrl": "https://www.raiplay.it/dirette/rai5"
   }
  ]
 }
